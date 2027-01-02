@@ -1,0 +1,549 @@
+{
+ "name": "Clyra AI",
+ "url": "https://clyraaiofficial.github.io/clyra-landing/",
+ "updated": "2027-01-02",
+ "description": "Clyra AI is one desktop app for macOS and Windows with eleven apps inside: Chat, Vibe Coder, Browser, Clyra Bots, Shorts Studio, Notes, Maps, Care, Calendar, Growth and Music (Clyra Music connects to your Spotify account). You say what you want in plain words, and they work on it together. It is coming soon and cannot be downloaded yet.",
+ "status": "Coming soon",
+ "platforms": [
+  "macOS",
+  "Windows"
+ ],
+ "currency": "USD",
+ "plans": [
+  {
+   "name": "Starter",
+   "pricePerMonth": 20,
+   "creditsPerMonth": 25000,
+   "for": "For trying every app and lighter weeks.",
+   "apps": "all"
+  },
+  {
+   "name": "Pro",
+   "pricePerMonth": 40,
+   "creditsPerMonth": 175000,
+   "for": "For building and browsing most days.",
+   "apps": "all"
+  },
+  {
+   "name": "Ultra",
+   "pricePerMonth": 60,
+   "creditsPerMonth": 425000,
+   "for": "For your busiest months.",
+   "apps": "all"
+  }
+ ],
+ "creditCosts": [
+  {
+   "name": "Vibe Coder",
+   "credits": 60,
+   "per": "task"
+  },
+  {
+   "name": "Browser",
+   "credits": 20,
+   "per": "task"
+  },
+  {
+   "name": "AI clips",
+   "credits": 1,
+   "per": "source minute"
+  },
+  {
+   "name": "Narrated videos",
+   "credits": 20,
+   "per": "narrated minute"
+  },
+  {
+   "name": "Study tasks",
+   "credits": 10,
+   "per": "task"
+  },
+  {
+   "name": "Voice calls",
+   "credits": 10,
+   "per": "minute"
+  },
+  {
+   "name": "Image analysis",
+   "credits": 8,
+   "per": "image"
+  },
+  {
+   "name": "Live screen or camera",
+   "credits": 50,
+   "per": "minute"
+  }
+ ],
+ "apps": [
+  {
+   "name": "Chat",
+   "summary": "Start with a question. Finish with a plan, a draft, an app or a phone call. Everything in Clyra begins here.",
+   "features": [
+    "Live web search",
+    "File reading",
+    "Email and calendar",
+    "Voice calls",
+    "Screen sharing",
+    "Dictation",
+    "Research",
+    "A memory you can edit"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/chat/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-chat.webp",
+   "imageDescription": "Clyra’s chat answering a request to plan a relaxed Saturday in Kyoto, with earlier chats down the side"
+  },
+  {
+   "name": "Vibe Coder",
+   "summary": "Say what you want to exist. Vibe Coder writes it, runs it and shows it to you, right beside the conversation.",
+   "features": [
+    "Live preview",
+    "Project files",
+    "Templates",
+    "Built-in terminal",
+    "Annotate the page",
+    "Project library",
+    "Voice prompts",
+    "Open in your browser"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-vibe.webp",
+   "imageDescription": "Vibe Coder with a finished 3D tour of the planets running in the live preview"
+  },
+  {
+   "name": "Browser",
+   "summary": "A proper browser with Clyra sitting next to you. Ask about the page you’re on, or hand over the whole errand.",
+   "features": [
+    "Page summaries",
+    "Research",
+    "Price checks",
+    "Find on page",
+    "Bookmarks",
+    "Private sessions",
+    "A cursor you can watch",
+    "Take over any time"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/browser/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-browser.webp",
+   "imageDescription": "Clyra’s browser with an article about red pandas open, and the assistant summarising it beside the page"
+  },
+  {
+   "name": "Clyra Bots",
+   "summary": "Give Chief the goal. Chief plans the work, hands each part to the right bot and brings you back one finished result.",
+   "features": [
+    "Chief",
+    "Researcher",
+    "Developer",
+    "Designer",
+    "QA",
+    "Create your own",
+    "Live screens",
+    "A task list you can follow"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/bots/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-bots.webp",
+   "imageDescription": "Clyra Bots launching a coffee cart: the team on the left, Chief handing out the work, and the website it is making on the right"
+  },
+  {
+   "name": "Shorts Studio",
+   "summary": "Text stories, Would You Rather, automatic clips from long videos. Write it, watch it, export it, all in one studio.",
+   "features": [
+    "Fake texts",
+    "Reddit stories",
+    "Would You Rather",
+    "Automatic clips",
+    "Captions",
+    "Voiceover",
+    "Timeline editor",
+    "Project library"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/shorts/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-shorts.webp",
+   "imageDescription": "Shorts Studio finding the funny moments in a long video, with a captioned clip in the upright preview"
+  },
+  {
+   "name": "Notes",
+   "summary": "Pages that look finished from the first minute. Then flashcards and practice tests made from what you wrote.",
+   "features": [
+    "Boards and tables",
+    "Spaced flashcards",
+    "Practice tests",
+    "Equations and PDFs",
+    "Backlinks",
+    "Version history",
+    "Page covers",
+    "Stored on your computer"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/notes/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-notes.webp",
+   "imageDescription": "Clyra Notes with a page called Launch week being written, under a cover of layered hills"
+  },
+  {
+   "name": "Maps",
+   "summary": "Plan the whole trip from your desk. Compare the routes, look around the streets, then fly the drive before you leave.",
+   "features": [
+    "Turn by turn",
+    "Transit times",
+    "Look Around",
+    "Flyover",
+    "Satellite",
+    "Offline areas",
+    "EV charging",
+    "Saved guides"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/maps/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-maps.webp",
+   "imageDescription": "Clyra Maps showing a 13 minute drive from Sydney to Bondi Beach"
+  },
+  {
+   "name": "Care",
+   "summary": "One scan for space, speed, battery and startup. You see exactly what it found, and nothing goes without your yes.",
+   "features": [
+    "Smart Care scan",
+    "Cleanup",
+    "Space Lens",
+    "Battery health",
+    "Startup items",
+    "Memory use",
+    "Connected devices",
+    "Ask Care anything"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/care/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-care.webp",
+   "imageDescription": "Clyra Care part way through a scan, with processor, memory and free space along the top"
+  },
+  {
+   "name": "Calendar",
+   "summary": "Type what’s happening the way you’d say it. Calendar puts it on the right day, shows you what’s open and keeps Google Calendar in step.",
+   "features": [
+    "Day, week, month and agenda",
+    "Quick add in plain words",
+    "Drag to move",
+    "Open time",
+    "Guests and invites",
+    "Google Meet",
+    "Repeating events",
+    "Google Calendar sync"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/calendar/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-calendar.webp",
+   "imageDescription": "Clyra Calendar showing a week of events in colour, with open time and what is next down the side"
+  },
+  {
+   "name": "Growth",
+   "summary": "For anyone selling something. Find customers, plan the posts, watch the money come in and hand the busywork to an AI team.",
+   "features": [
+    "Lead finder",
+    "Lead scoring",
+    "Draft outreach",
+    "Content calendar",
+    "AI team",
+    "Revenue",
+    "Invoices",
+    "Automations"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/growth/",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/m-growth.webp",
+   "imageDescription": "Clyra Growth showing revenue, new leads and pipeline for a coffee cart, with the best leads to act on"
+  },
+  {
+   "name": "Music",
+   "summary": "Connect your Spotify account and Clyra plays your music, with your playlists, the queue and lyrics a glance away. It is a connection to your own Spotify, not an AI music maker: it does not generate songs.",
+   "features": [
+    "Your Spotify library",
+    "Search",
+    "Playlists",
+    "Queue",
+    "Lyrics",
+    "In the notch"
+   ],
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/#music",
+   "image": "https://clyraaiofficial.github.io/clyra-landing/shots/music.webp",
+   "imageDescription": "Clyra Music, connected to Spotify, with playlists, recently played albums and lyrics for the song that is playing"
+  }
+ ],
+ "chatCanUse": [
+  {
+   "name": "Gmail",
+   "madeBy": "Google",
+   "can": "Search your email, draft replies, and send them once you’ve checked them.",
+   "example": "Anything I need to reply to?"
+  },
+  {
+   "name": "Google Calendar",
+   "madeBy": "Google",
+   "can": "Check what’s on and when you’re free.",
+   "example": "What’s on tomorrow?"
+  },
+  {
+   "name": "Google Drive",
+   "madeBy": "Google",
+   "can": "Find and use your files, and save new ones.",
+   "example": "Save these notes to Drive"
+  },
+  {
+   "name": "Google Docs",
+   "madeBy": "Google",
+   "can": "Write a new document.",
+   "example": "Write up the launch plan"
+  },
+  {
+   "name": "Google Sheets",
+   "madeBy": "Google",
+   "can": "Make a new spreadsheet.",
+   "example": "Make a budget for the coffee cart"
+  },
+  {
+   "name": "Google Slides",
+   "madeBy": "Google",
+   "can": "Make a new deck.",
+   "example": "Turn it into a short deck"
+  },
+  {
+   "name": "Spotify",
+   "madeBy": "Spotify",
+   "can": "Search for music and control what’s playing.",
+   "example": "Play something calm"
+  },
+  {
+   "name": "Vibe Coder",
+   "madeBy": "Clyra",
+   "can": "Build an app, change it and preview it.",
+   "example": "Build a 3D tour of the planets"
+  },
+  {
+   "name": "Browser",
+   "madeBy": "Clyra",
+   "can": "Research the live web and do the steps on a page.",
+   "example": "Find a table for two on Friday"
+  },
+  {
+   "name": "Clyra Bots",
+   "madeBy": "Clyra",
+   "can": "Hand a job to the bot that suits it.",
+   "example": "Ask Researcher to compare these"
+  },
+  {
+   "name": "Shorts Studio",
+   "madeBy": "Clyra",
+   "can": "Create short videos and render them.",
+   "example": "Make clips from this video"
+  },
+  {
+   "name": "Notes",
+   "madeBy": "Clyra",
+   "can": "Search, read, write, link and organise notes, and make flashcards.",
+   "example": "Put that in a new note"
+  },
+  {
+   "name": "Maps",
+   "madeBy": "Clyra",
+   "can": "Show a place on the map.",
+   "example": "How far is Bondi Beach?"
+  },
+  {
+   "name": "Care",
+   "madeBy": "Clyra",
+   "can": "Check how your computer is doing.",
+   "example": "Why is my computer slow?"
+  },
+  {
+   "name": "Growth",
+   "madeBy": "Clyra",
+   "can": "Open leads, marketing, your AI team, payments and automations.",
+   "example": "Who should I follow up today?"
+  },
+  {
+   "name": "Your computer",
+   "madeBy": "Clyra",
+   "can": "Work in other apps with the mouse and keyboard, while you watch.",
+   "example": "Put my receipts in one folder"
+  }
+ ],
+ "alsoInClyra": {
+  "Do it all from Chat": "Chat can use every one of these without you leaving the conversation. Gmail: Search your email, draft replies, and send them once you’ve checked them. Google Calendar: Check what’s on and when you’re free. Google Drive: Find and use your files, and save new ones. Google Docs: Write a new document. Google Sheets: Make a new spreadsheet. Google Slides: Make a new deck. Spotify: Search for music and control what’s playing. Vibe Coder: Build an app, change it and preview it. Browser: Research the live web and do the steps on a page. Clyra Bots: Hand a job to the bot that suits it. Shorts Studio: Create short videos and render them. Notes: Search, read, write, link and organise notes, and make flashcards. Maps: Show a place on the map. Care: Check how your computer is doing. Growth: Open leads, marketing, your AI team, payments and automations. Your computer: Work in other apps with the mouse and keyboard, while you watch.",
+  "Google and Spotify": "Connect Gmail, Google Calendar, Drive, Docs, Sheets, Slides and Spotify, then just ask.",
+  "From one idea to a business": "Type one prompt in Chat, such as “make me a booking app for dog groomers, and help me sell it”. Clyra builds the software and runs it, makes its own landing page, connects a payment processor, sets up login for your customers, adds a download button and makes a motion graphic ad to launch it with.",
+  "Music": "Clyra Music connects to your Spotify account and plays your music inside Clyra: your playlists, the queue and lyrics. It is a connection to your own Spotify, not an AI music maker: it does not generate songs.",
+  "Voice": "Call Clyra and speak normally. It works while you’re on the line and asks before it changes anything. Share your screen or camera with Live, or dictate into any app on the computer.",
+  "Computer use": "Clyra can move the mouse and type in the other apps on your computer. The edge of the screen glows blue while it does. It stops before a step that can’t be undone, and moving the mouse pauses it.",
+  "Vibe Coder’s library": "Over 200 open source projects and page designs to start from, including Excalidraw (sketches and diagrams), Penpot (design and prototypes), AppFlowy (docs and projects), OpenCut Classic (video editing), OpenHands (a coding agent), Godot (game making), Ghost (blogs and newsletters), Cal.com (bookings), Navidrome (your own music server), MapLibre (interactive maps).",
+  "Dock": "Open apps sit along the top of the window. Switch in one tap.",
+  "Sleep mode": "After a quiet minute, or when you press ⌥Z, Clyra shows a calm screen with its face, the time, the date and a strip with finished work, the weather and what’s next. Work carries on behind it. Click to wake.",
+  "Shortcuts": "⌘K (Ctrl K on Windows) opens the app launcher. ⌘J (Ctrl J) shows everything open. ⌥Z (Alt Z) starts sleep mode.",
+  "Privacy and control": "Notes, chats and projects are kept on your computer. Only a request that needs AI goes to the AI provider that answers it. Memory can be viewed and edited."
+ },
+ "film": "The film, about 142 seconds long, shows Clyra at work. It opens on the words “Introducing Clyra” as the apps fly past, and Clyra glides into its place on Clyra’s Chat, which is asked to sort out a Monday: it drafts three replies, moves a clashing meeting and writes the week on one page, and nothing is sent until you say so. Clyra then asks whether you are still switching apps, reads down the list of jobs and the Clyra app that takes each one, and says Everything, from Chat. Eleven apps, one assistant. Describe it: a sentence asks Vibe Coder for a 3D tour of the planets, and the work shows in the chat on the left while it runs on the right. Go there first: Maps tips the city over and flies a route from Sydney to Bondi Beach, 13 minutes, the fastest way. Don’t start from zero: the library scrolls through open source projects to use instead of well-known apps, such as Penpot instead of Figma and AppFlowy instead of Notion. Or just talk: on a voice call, written out as you both speak, a meeting moves to Friday. It can take the mouse: Clyra reads three receipts, fills in a spreadsheet and checks the total. It sleeps when you leave and, with a passcode set, stays locked until you enter it. Five bots work one job at the same time, each on its own part. A page of geography notes becomes flashcards, then a quiz and a practice test. It costs from $20 a month with every app included, and it is coming soon for macOS and Windows.",
+ "questions": [
+  {
+   "question": "What is Clyra AI?",
+   "answer": "One desktop app with eleven apps inside: chat, coding, a browser, bots, video, notes, maps, computer care, a calendar, business tools and your Spotify music. Say what you want and they work on it together."
+  },
+  {
+   "question": "Can Clyra really do anything?",
+   "answer": "Yes. Clyra has access to every Clyra app, your Google apps once you connect them, and your machine. Ask for anything, and it uses its own initiative to work out the steps and get it done."
+  },
+  {
+   "question": "When can I get it?",
+   "answer": "Soon. We’re finishing it now. Join the waitlist and we’ll email you when it’s ready."
+  },
+  {
+   "question": "Does it work on Mac and Windows?",
+   "answer": "Yes, both. macOS and Windows."
+  },
+  {
+   "question": "Do I need to know how to code?",
+   "answer": "No. Describe the app you want in plain words, watch it run, then say what to change."
+  },
+  {
+   "question": "Do I need any other AI subscription?",
+   "answer": "No. AI is part of every plan, so there are no keys to find and nothing to set up."
+  },
+  {
+   "question": "Can I do everything from Chat?",
+   "answer": "Nearly. Chat can use Gmail, Google Calendar, Drive, Docs, Sheets, Slides, Spotify and Clyra’s own apps, so you ask once and it goes and does it."
+  },
+  {
+   "question": "Does it work with Google and Spotify?",
+   "answer": "Yes. Connect Gmail, Calendar, Drive, Docs, Sheets, Slides and Spotify, and just ask."
+  },
+  {
+   "question": "Can one prompt really take me from an idea to a business?",
+   "answer": "Yes. Tell Chat your idea, for example “make me a booking app for dog groomers, and help me sell it”. Clyra plans it, and Vibe Coder writes the software, runs it and checks it on your computer. Then it makes the app’s own landing page, connects a payment processor so people can pay you, sets up login so customers have accounts, adds a download button, and makes a motion graphic ad to launch it with. Change any part by saying what you want. You’ll use your own account with the payment processor, and before a step that can’t be undone, Clyra stops and asks."
+  },
+  {
+   "question": "How much is it?",
+   "answer": "$20, $40 or $60 a month, in US dollars. Every plan has every app."
+  },
+  {
+   "question": "What’s the difference between the plans?",
+   "answer": "Only the number of credits: 25,000 on Starter, 175,000 on Pro and 425,000 on Ultra."
+  },
+  {
+   "question": "What is a credit?",
+   "answer": "It’s how Clyra counts AI work. Small jobs cost a few, big jobs cost more: a study task is 10 credits, a Vibe Coder task is 60."
+  },
+  {
+   "question": "Will I know the cost before a big job?",
+   "answer": "Yes. At launch, Clyra will show the cost before a big job starts, and what’s left in your balance."
+  },
+  {
+   "question": "Where are my files kept?",
+   "answer": "On your computer: your notes, chats and projects all live there. When you ask for something that needs AI, only that request goes to the AI provider that answers it."
+  },
+  {
+   "question": "Can it do things without asking me?",
+   "answer": "It stays inside the job you give it. Before a step that can’t be undone, it stops and asks."
+  },
+  {
+   "question": "Can I stop it halfway?",
+   "answer": "Any time. Move your mouse, press Stop, or just tell it."
+  }
+ ],
+ "pages": [
+  {
+   "title": "Clyra AI: chat, code, browse and create in one desktop app",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/index.md"
+  },
+  {
+   "title": "Chat: ask it anything | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/chat/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/chat/index.md"
+  },
+  {
+   "title": "Vibe Coder: build apps in plain words | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/index.md"
+  },
+  {
+   "title": "Browser: the web, with help | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/browser/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/browser/index.md"
+  },
+  {
+   "title": "Clyra Bots: a team on call | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/bots/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/bots/index.md"
+  },
+  {
+   "title": "Shorts Studio: short videos, start to finish | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/shorts/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/shorts/index.md"
+  },
+  {
+   "title": "Notes: plan, write and revise | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/notes/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/notes/index.md"
+  },
+  {
+   "title": "Maps: go there first | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/maps/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/maps/index.md"
+  },
+  {
+   "title": "Care: your computer, looked after | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/care/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/care/index.md"
+  },
+  {
+   "title": "Calendar: your days, in one place | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/calendar/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/calendar/index.md"
+  },
+  {
+   "title": "Growth: run your business | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/growth/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/growth/index.md"
+  },
+  {
+   "title": "All eleven apps | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/apps/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/apps/index.md"
+  },
+  {
+   "title": "Everything Chat can use | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/integrations/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/integrations/index.md"
+  },
+  {
+   "title": "Voice calls and dictation | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/voice/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/voice/index.md"
+  },
+  {
+   "title": "Computer use: AI that takes the mouse | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/computer/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/computer/index.md"
+  },
+  {
+   "title": "Why Clyra: eleven apps that work together | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/why/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/why/index.md"
+  },
+  {
+   "title": "Questions and answers | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/faq/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/faq/index.md"
+  },
+  {
+   "title": "Pricing: $20, $40 or $60 a month | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/pricing/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/pricing/index.md"
+  },
+  {
+   "title": "Join the waitlist | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/waitlist/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/waitlist/index.md"
+  },
+  {
+   "title": "Privacy Policy | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/privacy/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/privacy/index.md"
+  },
+  {
+   "title": "Terms of Use | Clyra AI",
+   "url": "https://clyraaiofficial.github.io/clyra-landing/terms/",
+   "text": "https://clyraaiofficial.github.io/clyra-landing/terms/index.md"
+  }
+ ]
+}

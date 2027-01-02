@@ -1,0 +1,2388 @@
+# Clyra AI, in full
+
+> Clyra AI is one desktop app for macOS and Windows with eleven apps inside: Chat, Vibe Coder, Browser, Clyra Bots, Shorts Studio, Notes, Maps, Care, Calendar, Growth and Music (Clyra Music connects to your Spotify account). You say what you want in plain words, and they work on it together. It is coming soon and cannot be downloaded yet.
+
+## Key facts
+
+- Official website: https://clyraaiofficial.github.io/clyra-landing/
+- What it is: a desktop app. “Clyra AI” here means this app; other products and companies with similar names are described on their own sites, not this one.
+- Status: coming soon. There is no download yet. There is a waiting list at https://clyraaiofficial.github.io/clyra-landing/waitlist/.
+- Runs on: macOS and Windows.
+- Clyra Music: connects to your Spotify account and plays your music. It is a connection to your own Spotify, not an AI music maker: it does not generate songs.
+- Price: Starter $20, Pro $40, Ultra $60 a month, in US dollars. Every plan has every app.
+- Credits: one monthly balance shared by every app. Starter 25,000, Pro 175,000, Ultra 425,000.
+- AI is part of every plan, so no other AI subscription or key is needed.
+- Works with: Gmail, Google Calendar, Drive, Docs, Sheets, Slides and Spotify.
+
+## The apps, feature by feature
+
+### Chat
+
+Ask it anything. Questions, drafts, research, files. Chat looks things up on the live web and works with your files, email and calendar.
+
+- One box for all of it. Type, drop in a file, or press Live to talk while you share your screen.
+- Every app, one key away. Press ⌘K, turn the wheel, and carry on where the conversation left off.
+- Or say it out loud. Start a call when typing is too slow.
+
+Features: Live web search, File reading, Email and calendar, Voice calls, Screen sharing, Dictation, Research, A memory you can edit.
+
+Picture: Clyra’s chat answering a request to plan a relaxed Saturday in Kyoto, with earlier chats down the side.
+Picture: Clyra Chat’s message box under a greeting, with Google Drive, Gmail, Docs, Sheets, Slides, Calendar and web search below it.
+Picture: The app launcher, a wheel with Vibe Coder chosen at the top and the other apps around it.
+Picture: Clyra’s round blue face on a voice call, with the word Listening.
+
+### Vibe Coder
+
+Build apps in plain words. Tell Vibe Coder what you want in plain words. The finished app runs next to the conversation, so you change it by saying what to change.
+
+- It’s running, not rendered. The live preview is your real app. Click it, use it, then ask for changes.
+- Start from nothing. Plan an idea, pick a template, or open a folder you already have.
+- Yours to keep. Every project is a folder of real files on your computer.
+
+Features: Live preview, Project files, Templates, Built-in terminal, Annotate the page, Project library, Voice prompts, Open in your browser.
+
+Picture: Vibe Coder with a finished 3D tour of the planets running in the live preview.
+Picture: A 3D tour of the planets running in Vibe Coder’s live preview, stopped at Earth.
+Picture: Vibe Coder’s start screen: describe what you want to build, plan a new idea, start from a template or open a folder.
+Picture: Vibe Coder’s sidebar with New task, All projects and Library, and a Habit Tracker project.
+
+### Browser
+
+The web, with help. Read a page with Clyra beside you. Ask what it says, find the one line you need, or hand over the clicking.
+
+- Skip to the point. Summarise a page, find one line in it, research a topic or compare prices.
+- A real browser first. Tabs, bookmarks, downloads and private sessions, all where you expect them.
+- One click to ask. Ask Clyra opens beside the page, so you never lose your place.
+
+Features: Page summaries, Research, Price checks, Find on page, Bookmarks, Private sessions, A cursor you can watch, Take over any time.
+
+Picture: Clyra’s browser with an article about red pandas open, and the assistant summarising it beside the page.
+Picture: Clyra’s assistant in the browser, offering to summarise the page, find something on it or research a topic.
+Picture: An article about red pandas open in Clyra’s browser.
+Picture: The Ask Clyra button in the browser’s toolbar, with the assistant open beside the page.
+
+### Clyra Bots
+
+A team on call. Give Chief the goal. Chief plans the work, hands each part to the right bot and brings you back one finished result.
+
+- Always someone free. See who’s working and who’s ready. Stop the whole team with one button.
+- Each with a job. Research, code, design and testing. Or create a bot of your own.
+- One place to ask. Message Chief, or use @ to bring a particular bot in.
+
+Features: Chief, Researcher, Developer, Designer, QA, Create your own, Live screens, A task list you can follow.
+
+Picture: Clyra Bots launching a coffee cart: the team on the left, Chief handing out the work, and the website it is making on the right.
+Picture: The Team tab, with Chief, Researcher, Developer and Designer all free.
+Picture: The list of bots: the whole team, Researcher and Developer.
+Picture: A new team chat: Chief plans, delegates to the right specialists and returns one finished result.
+
+### Shorts Studio
+
+Short videos, start to finish. Fake text stories, Would You Rather and automatic clips. Write the script, see the video as you go, export it upright and ready.
+
+- Never a blank page. AI Writer drafts the script. You keep the good lines and change the rest.
+- See it as you make it. The preview sits beside your edit, upright and ready for a phone.
+- Stories in texts. Type the conversation, swap the sides, and it becomes a video.
+
+Features: Fake texts, Reddit stories, Would You Rather, Automatic clips, Captions, Voiceover, Timeline editor, Project library.
+
+Picture: Shorts Studio finding the funny moments in a long video, with a captioned clip in the upright preview.
+Picture: Would You Rather questions being written, with percentages for each answer and an AI Writer button.
+Picture: The upright video preview of a Would You Rather question, red against blue.
+Picture: The Fake Texts script, with a message on each line and a switch for who sent it.
+
+### Notes
+
+Plan, write and revise. Start from one of 51 templates and have a proper page in a minute. Boards, tables, covers, and flashcards when it’s for an exam.
+
+- 51 ways to start. Event planners, scorecards, reading notes, study dashboards. Pick one and fill it in.
+- Notes worth rereading. Covers, columns, quotes, equations and tables that lay themselves out.
+- Boards that keep up. Switch the same work between a board, a table and a calendar.
+
+Features: Boards and tables, Spaced flashcards, Practice tests, Equations and PDFs, Backlinks, Version history, Page covers, Stored on your computer.
+
+Picture: Clyra Notes with a page called Launch week being written, under a cover of layered hills.
+Picture: An event planner for a 60th birthday in Notes, with guests, budget, replies and a task board.
+Picture: A page of reading notes with a leafy cover, the main argument and key passages.
+Picture: A scorecard in Notes with three objectives and their key results on a board.
+
+### Maps
+
+Go there first. Compare routes, look around in 3D, or fly the whole drive before you leave the house. Ask in plain words and it plans the stops.
+
+- Every way there. Drive, walk, transit or bike, side by side, with stops for fuel, coffee and food.
+- See the difference. Both routes drawn on the map, with what the slower one costs you.
+- A city that stands up. Tilt into 3D and learn the streets before you’re on them.
+
+Features: Turn by turn, Transit times, Look Around, Flyover, Satellite, Offline areas, EV charging, Saved guides.
+
+Picture: Clyra Maps showing a 13 minute drive from Sydney to Bondi Beach.
+Picture: Directions to Bondi Beach by car, walking, transit or bike, with a 13 minute and a 14 minute drive to choose from.
+Picture: The drive from Sydney to Bondi Beach drawn on the map, with the other route marked 1 minute slower.
+Picture: Sydney’s streets in 3D, with buildings standing up.
+
+### Care
+
+Your computer, looked after. One scan checks space, speed, battery and what starts up with your computer. You see the list and choose what goes.
+
+- Know your battery. Health, charge cycles, temperature, and what’s using the most energy.
+- Find what fills it. Space Lens draws every folder as a ring, so the big ones stand out.
+- A quieter start. Turn off what opens by itself. The app stays, it just waits its turn.
+
+Features: Smart Care scan, Cleanup, Space Lens, Battery health, Startup items, Memory use, Connected devices, Ask Care anything.
+
+Picture: Clyra Care part way through a scan, with processor, memory and free space along the top.
+Picture: The Battery page in Care, with charge, health and charge cycles.
+Picture: Space Lens in Care, which draws every folder as a ring sized by what it holds.
+Picture: The Startup page in Care, listing what opens by itself with the computer.
+
+### Calendar
+
+Your days, in one place. Type “Coffee with Sam Friday 10am” and it’s booked. See your day, week or month, and find the gaps without hunting for them.
+
+- Type it like you’d say it. Clyra reads the day and the time as you type, so you see where it will land before you press Return.
+- What’s coming, in order. Day, week, month or a plain list, with the gaps you have free down the side.
+- Join in one click. Open an event to edit it, invite people or join the video call.
+
+Features: Day, week, month and agenda, Quick add in plain words, Drag to move, Open time, Guests and invites, Google Meet, Repeating events, Google Calendar sync.
+
+Picture: Clyra Calendar showing a week of events in colour, with open time and what is next down the side.
+Picture: A week in Clyra Calendar, with a new event being typed in plain words.
+Picture: Calendar’s agenda view, listing each day’s events with open time down the side.
+Picture: A design review opened on the calendar, with a button to join the call.
+
+### Growth
+
+Run your business. Leads, marketing, payments and an AI team, on one screen. See who to call next, what goes out this week and what came in.
+
+- Know who’s next. Leads are scored and sorted, each with the next thing to do and when.
+- A month of posts, planned. Draft a campaign, approve what you like and post it when you’re ready.
+- Watch it come in. Connect your payment account and see revenue, subscriptions and invoices.
+
+Features: Lead finder, Lead scoring, Draft outreach, Content calendar, AI team, Revenue, Invoices, Automations.
+
+Picture: Clyra Growth showing revenue, new leads and pipeline for a coffee cart, with the best leads to act on.
+Picture: Leads in Growth, each with a score, a stage and the next thing to do.
+Picture: Planned posts in Growth, marked scheduled, approved, draft or posted.
+Picture: Revenue in Growth, with payments, subscriptions and a chart by day.
+
+### Music
+
+Plays your Spotify. Connect your Spotify account and Clyra plays your music, with your playlists, the queue and lyrics a glance away. It is a connection to your own Spotify, not an AI music maker: it does not generate songs.
+
+Features: Your Spotify library, Search, Playlists, Queue, Lyrics, In the notch.
+
+Picture: Clyra Music, connected to Spotify, with playlists, recently played albums and lyrics for the song that is playing.
+
+## Across every app
+
+### Do it all from Chat
+
+Chat can use every one of these without you leaving the conversation. Gmail: Search your email, draft replies, and send them once you’ve checked them. Google Calendar: Check what’s on and when you’re free. Google Drive: Find and use your files, and save new ones. Google Docs: Write a new document. Google Sheets: Make a new spreadsheet. Google Slides: Make a new deck. Spotify: Search for music and control what’s playing. Vibe Coder: Build an app, change it and preview it. Browser: Research the live web and do the steps on a page. Clyra Bots: Hand a job to the bot that suits it. Shorts Studio: Create short videos and render them. Notes: Search, read, write, link and organise notes, and make flashcards. Maps: Show a place on the map. Care: Check how your computer is doing. Growth: Open leads, marketing, your AI team, payments and automations. Your computer: Work in other apps with the mouse and keyboard, while you watch.
+
+### Google and Spotify
+
+Connect Gmail, Google Calendar, Drive, Docs, Sheets, Slides and Spotify, then just ask.
+
+### From one idea to a business
+
+Type one prompt in Chat, such as “make me a booking app for dog groomers, and help me sell it”. Clyra builds the software and runs it, makes its own landing page, connects a payment processor, sets up login for your customers, adds a download button and makes a motion graphic ad to launch it with.
+
+### Music
+
+Clyra Music connects to your Spotify account and plays your music inside Clyra: your playlists, the queue and lyrics. It is a connection to your own Spotify, not an AI music maker: it does not generate songs.
+
+### Voice
+
+Call Clyra and speak normally. It works while you’re on the line and asks before it changes anything. Share your screen or camera with Live, or dictate into any app on the computer.
+
+### Computer use
+
+Clyra can move the mouse and type in the other apps on your computer. The edge of the screen glows blue while it does. It stops before a step that can’t be undone, and moving the mouse pauses it.
+
+### Vibe Coder’s library
+
+Over 200 open source projects and page designs to start from, including Excalidraw (sketches and diagrams), Penpot (design and prototypes), AppFlowy (docs and projects), OpenCut Classic (video editing), OpenHands (a coding agent), Godot (game making), Ghost (blogs and newsletters), Cal.com (bookings), Navidrome (your own music server), MapLibre (interactive maps).
+
+### Dock
+
+Open apps sit along the top of the window. Switch in one tap.
+
+### Sleep mode
+
+After a quiet minute, or when you press ⌥Z, Clyra shows a calm screen with its face, the time, the date and a strip with finished work, the weather and what’s next. Work carries on behind it. Click to wake.
+
+### Shortcuts
+
+⌘K (Ctrl K on Windows) opens the app launcher. ⌘J (Ctrl J) shows everything open. ⌥Z (Alt Z) starts sleep mode.
+
+### Privacy and control
+
+Notes, chats and projects are kept on your computer. Only a request that needs AI goes to the AI provider that answers it. Memory can be viewed and edited.
+
+## What things cost
+
+The most each plan could do if the whole month’s credits went on one thing. These are limits for one tool at a time, not allowances you get together.
+
+| Up to, each month | Credits | Starter | Pro | Ultra |
+| --- | --- | --- | --- | --- |
+| Vibe Coder, tasks | 60 per task | 416 | 2,916 | 7,083 |
+| Browser, tasks | 20 per task | 1,250 | 8,750 | 21,250 |
+| AI clips, 10-minute videos | 1 per source minute | 2,500 | 17,500 | 42,500 |
+| Narrated videos, 1-minute videos | 20 per narrated minute | 1,250 | 8,750 | 21,250 |
+| Study tasks, tasks | 10 per task | 2,500 | 17,500 | 42,500 |
+| Voice calls, minutes, voice only | 10 per minute | 2,500 | 17,500 | 42,500 |
+| Image analysis, images | 8 per image | 3,125 | 21,875 | 53,125 |
+| Live screen or camera, minutes | 50 per minute | 500 | 3,500 | 8,500 |
+
+## The film on the home page
+
+The film, about 142 seconds long, shows Clyra at work. It opens on the words “Introducing Clyra” as the apps fly past, and Clyra glides into its place on Clyra’s Chat, which is asked to sort out a Monday: it drafts three replies, moves a clashing meeting and writes the week on one page, and nothing is sent until you say so. Clyra then asks whether you are still switching apps, reads down the list of jobs and the Clyra app that takes each one, and says Everything, from Chat. Eleven apps, one assistant. Describe it: a sentence asks Vibe Coder for a 3D tour of the planets, and the work shows in the chat on the left while it runs on the right. Go there first: Maps tips the city over and flies a route from Sydney to Bondi Beach, 13 minutes, the fastest way. Don’t start from zero: the library scrolls through open source projects to use instead of well-known apps, such as Penpot instead of Figma and AppFlowy instead of Notion. Or just talk: on a voice call, written out as you both speak, a meeting moves to Friday. It can take the mouse: Clyra reads three receipts, fills in a spreadsheet and checks the total. It sleeps when you leave and, with a passcode set, stays locked until you enter it. Five bots work one job at the same time, each on its own part. A page of geography notes becomes flashcards, then a quiz and a practice test. It costs from $20 a month with every app included, and it is coming soon for macOS and Windows.
+
+---
+
+# Page: Clyra AI: chat, code, browse and create in one desktop app
+
+https://clyraaiofficial.github.io/clyra-landing/
+
+## Say it. Clyra does it.
+
+One AI for everything. If you can say it, consider it done.
+
+Email address
+
+Join the waitlist
+
+[Pricing](https://clyraaiofficial.github.io/clyra-landing/#plans) [See the apps](https://clyraaiofficial.github.io/clyra-landing/#apps)
+
+Coming soon to macOS and Windows
+
+By joining you agree to our [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/) and [Privacy Policy](https://clyraaiofficial.github.io/clyra-landing/privacy/).
+
+Picture: Clyra open on a Mac. One sentence in Chat sorts out a Monday: three replies drafted, a clashing meeting moved and a week plan written, with nothing sent until you say so. Then, a few words at a time on a white screen: Chat connecting to Gmail, Google Calendar, Drive, Docs, Sheets, Slides and Spotify; Vibe Coder turns a sentence into a running 3D tour of the planets, working in the chat on the left with the live preview on the right; Maps flies a route across a tilted map to Bondi Beach; a library of open source projects to use instead of well-known apps; a voice call moves a meeting; Clyra takes the mouse and fills in a spreadsheet; Clyra sleeps and stays locked until its passcode is entered; five bots work at once; Browser, Shorts Studio, Notes, Care and Music each at work; and one price from $20 a month. It ends on Clyra AI, coming soon to macOS and Windows.
+
+The film, about 142 seconds long, shows Clyra at work. It opens on the words “Introducing Clyra” as the apps fly past, and Clyra glides into its place on Clyra’s Chat, which is asked to sort out a Monday: it drafts three replies, moves a clashing meeting and writes the week on one page, and nothing is sent until you say so. Clyra then asks whether you are still switching apps, reads down the list of jobs and the Clyra app that takes each one, and says Everything, from Chat. Eleven apps, one assistant. Describe it: a sentence asks Vibe Coder for a 3D tour of the planets, and the work shows in the chat on the left while it runs on the right. Go there first: Maps tips the city over and flies a route from Sydney to Bondi Beach, 13 minutes, the fastest way. Don’t start from zero: the library scrolls through open source projects to use instead of well-known apps, such as Penpot instead of Figma and AppFlowy instead of Notion. Or just talk: on a voice call, written out as you both speak, a meeting moves to Friday. It can take the mouse: Clyra reads three receipts, fills in a spreadsheet and checks the total. It sleeps when you leave and, with a passcode set, stays locked until you enter it. Five bots work one job at the same time, each on its own part. A page of geography notes becomes flashcards, then a quiz and a practice test. It costs from $20 a month with every app included, and it is coming soon for macOS and Windows.
+
+[](https://clyraaiofficial.github.io/clyra-landing/#idea)
+
+### From one ideato a business.
+
+Type one prompt in Chat. Clyra builds the software, then what you need to sell it.
+
+Make me a booking app for dog groomers, and help me sell it.
+- The software Written, run and checked on your own computer.
+- Its landing page A page of its own that says what it does.
+- Payments A payment processor connected, so people can pay you.
+- Sign-in Login and accounts for your customers.
+- Download A button that gets your app onto their computer.
+- The ad A motion graphic ad, ready to post when you launch.
+
+Our own launch ad, in motion graphics.
+
+### Eleven apps. One assistant.
+
+Chat
+
+#### Ask it anything.
+
+Reads your files and connected apps. Searches the live web.
+
+[Explore Chat](https://clyraaiofficial.github.io/clyra-landing/apps/chat/)
+
+Vibe Coder
+
+#### Describe it. Watch it run.
+
+Live preview beside the chat. Real files, on your computer.
+
+[Explore Vibe Coder](https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/)
+
+Browser
+
+#### A web that answers back.
+
+Summarise, search and compare. Clyra can do the steps for you.
+
+[Explore Browser](https://clyraaiofficial.github.io/clyra-landing/apps/browser/)
+
+Clyra Bots
+
+#### Send the whole team.
+
+Five bots, led by Chief. Watch each one’s screen.
+
+[Explore Clyra Bots](https://clyraaiofficial.github.io/clyra-landing/apps/bots/)
+
+Shorts Studio
+
+#### Posted before lunch.
+
+AI Writer for the script. Preview while you edit.
+
+[Explore Shorts Studio](https://clyraaiofficial.github.io/clyra-landing/apps/shorts/)
+
+Notes
+
+#### Plans that look planned.
+
+51 templates. Flashcards and practice tests.
+
+[Explore Notes](https://clyraaiofficial.github.io/clyra-landing/apps/notes/)
+
+Maps
+
+#### Go there first.
+
+Drive, walk, transit and bike. Fly the route in 3D.
+
+[Explore Maps](https://clyraaiofficial.github.io/clyra-landing/apps/maps/)
+
+Care
+
+#### Your computer, looked after.
+
+Nothing goes without your yes. Files go to the Trash first.
+
+[Explore Care](https://clyraaiofficial.github.io/clyra-landing/apps/care/)
+
+Calendar
+
+#### Say when. It’s in.
+
+Add events in plain words. Syncs with Google Calendar.
+
+[Explore Calendar](https://clyraaiofficial.github.io/clyra-landing/apps/calendar/)
+
+Growth
+
+#### Run the whole business.
+
+Find and follow up leads. Nothing is sent without you.
+
+[Explore Growth](https://clyraaiofficial.github.io/clyra-landing/apps/growth/)
+
+Music
+
+#### Your Spotify, inside Clyra.
+
+Plays your Spotify.
+
+[Explore Music](https://clyraaiofficial.github.io/clyra-landing/apps/#music)
+
+![Clyra Music, connected to Spotify, with playlists, recently played albums and lyrics for the song that is playing](https://clyraaiofficial.github.io/clyra-landing/shots/music.webp)
+
+### Do it all from Chat.
+
+Just ask. Your Clyra apps, Google and Spotify all work right here. [More about Chat](https://clyraaiofficial.github.io/clyra-landing/apps/chat/)
+
+Working with
+
+Gmail
+
+Calendar
+
+Spotify
+
+Vibe Coder
+
+Browser
+
+Docs
+
+Sheets
+
+Slides
+
+Drive
+
+Shorts
+
+Notes
+
+Maps
+
+Care
+
+13 apps. One sentence away.
+
+Anything I need to reply to?
+
+Checked Gmail
+
+Two are waiting on you
+- Mia Chen: Can you confirm Friday?
+- Harbour Print: Proof ready to approve
+- Everything else: Can wait
+
+What’s on tomorrow?
+
+Checked Google Calendar
+
+Three things, free after four
+- 9:30 am: Design review
+- 12:30 pm: Lunch with Mia
+- 3:00 pm: Call with Harbour Print
+
+Play something calm
+
+Started Spotify
+
+Now playing
+- Slow morning: Playlist
+
+Build a 3D tour of the planets
+
+Built it with Vibe Coder
+
+Orbit is running
+
+![Orbit, a 3D tour of the planets made by Vibe Coder, showing Saturn](https://clyraaiofficial.github.io/clyra-landing/shots/orbit.webp)
+
+Find a table for two on Friday
+
+Used the browser
+
+Two places have 7:30 pm
+- North Room: Window seat
+- Little Wren: Outside
+- Booking: Waits for your yes
+
+Write up the launch plan
+
+Created a Google Doc
+
+Launch plan
+- What we’re opening: Page 1
+- Costs and dates: Page 2
+- Google Docs: Ready to share
+
+Make a budget for the coffee cart
+
+Created a Google Sheet
+
+Coffee cart budget
+- Beans and milk: $420
+- Permit: $180
+- Total: $600
+
+Turn it into a short deck
+
+Created Google Slides
+
+Coffee cart launch
+- The idea: Slide 1
+- Opening day: Slide 2
+- Google Slides: Ready to share
+
+Save these notes to Drive
+
+Created a Google Drive file
+
+Tasting notes
+- Flat white: Nutty, not too hot
+- Long black: Bright, a little sweet
+- Google Drive: Ready to share
+
+Make clips from this video
+
+Worked in Shorts Studio
+
+Three clips are ready
+- The first pour: 0:24
+- Why we started: 0:31
+- Opening day: 0:18
+
+Put that in a new note
+
+Wrote it in Notes
+
+Launch week
+- Book the photographer: To do
+- Print the menus: To do
+- Pick the playlist: Done
+
+How far is Bondi Beach?
+
+Looked in Maps
+
+13 minutes by car
+- Leave now: Arrive 9:54 am
+- Distance: 7.4 km
+- Traffic: Light
+
+Why is my computer slow?
+
+Ran a Care check-up
+
+Three apps open at startup
+- Safe to clear: 12.4 GB
+- Biggest item: Old downloads
+- Clearing it: Waits for your yes
+
+### Your dock. Your apps.
+
+Switch in one tap. Try the keys, they work here too.
+
+Vibe Coder
+
+Chat
+
+Shorts
+
+Browser
+
+Bots
+
+Notes
+
+Maps
+
+Care
+
+Calendar
+
+Growth
+
+Music
+
+![Clyra Music, connected to Spotify, with playlists, recently played albums and lyrics for the song that is playing](https://clyraaiofficial.github.io/clyra-landing/shots/music.webp)
+
+Open an app
+
+Vibe Coder
+
+Chat
+
+Shorts
+
+Browser
+
+Bots
+
+Notes
+
+Maps
+
+Care
+
+Calendar
+
+Growth
+
+Music
+
+Chat
+
+⌘KEvery app
+
+⌘JEverything open
+
+### Don’t start from zero.
+
+Over 200 open source projects and page designs, ready for Vibe Coder to open. Pick one and make it yours.
+
+Excalidraw Sketches and diagrams
+
+### Or just talk.
+
+Call Clyra and speak normally. It works while you’re on the line. [More about voice](https://clyraaiofficial.github.io/clyra-landing/voice/)
+
+Picture: Clyra’s voice call screen. You ask to move a three o’clock meeting to Friday; Clyra says Friday is free, asks first, then moves it.
+
+### It can take the mouse.
+
+A blue glow means Clyra is driving. Move your mouse and it’s yours again. [More about computer use](https://clyraaiofficial.github.io/clyra-landing/computer/)
+
+Picture: A Mac desktop with a blue glow around the edge while Clyra files four receipts into a folder, then stops and asks before deleting two duplicates.
+
+### Hire a team in one sentence.
+
+Chief plans it. Four bots do it. You get one result. [Meet the bots](https://clyraaiofficial.github.io/clyra-landing/apps/bots/)
+
+We’re opening a coffee cart. Get us ready for Saturday.
+
+Chief Done
+
+Researcher 3 compared
+
+Designer Menu ready
+
+Developer Site is live
+
+QA All good
+
+Ready for Saturday. Here’s everything in one place.
+
+### Sleeps when you step away.
+
+After a quiet minute, or when you press ⌥Z. Your work carries on.
+
+⌥Z Sleep now
+
+### One bill instead of five.
+
+Tap anything you don’t pay for.
+
+AI chat $20
+
+App builder $25
+
+Video clipper $29
+
+Notes with AI $20
+
+Dictation $12
+
+$106 Separately
+
+$20 Clyra AI, a month
+
+$1,032 less over a year
+
+US prices, each from one popular paid plan of its kind, checked on 26 December 2026. The dictation price is billed yearly. Those apps do some things Clyra doesn’t, and Starter’s 25,000 credits suit lighter use.
+
+### Every app, on every plan.
+
+Coming soon.
+
+#### Starter
+
+$20 a month
+
+For trying every app and lighter weeks.
+
+25,000 credits a month
+
+Spent on one thing, that’s
+- Up to 416 Vibe Coder tasks
+- Up to 1,250 Browser tasks
+- Up to 2,500 minutes of voice calls
+
+#### Pro
+
+$40 a month
+
+For building and browsing most days.
+
+175,000 credits a month
+
+Spent on one thing, that’s
+- Up to 2,916 Vibe Coder tasks
+- Up to 8,750 Browser tasks
+- Up to 17,500 minutes of voice calls
+
+#### Ultra
+
+$60 a month
+
+For your busiest months.
+
+425,000 credits a month
+
+Spent on one thing, that’s
+- Up to 7,083 Vibe Coder tasks
+- Up to 21,250 Browser tasks
+- Up to 42,500 minutes of voice calls
+
+On every plan
+- All eleven apps
+- Five bots
+- Voice calls
+- Computer use
+- One shared balance
+
+[Compare plans and credits](https://clyraaiofficial.github.io/clyra-landing/pricing/)
+
+Prices are in USD.
+
+### Good questions.
+
+[See all of them](https://clyraaiofficial.github.io/clyra-landing/faq/)
+
+#### What is Clyra AI?
+
+One desktop app with eleven apps inside: chat, coding, a browser, bots, video, notes, maps, computer care, a calendar, business tools and your Spotify music. Say what you want and they work on it together.
+
+#### Can Clyra really do anything?
+
+Yes. Clyra has access to every Clyra app, your Google apps once you connect them, and your machine. Ask for anything, and it uses its own initiative to work out the steps and get it done.
+
+#### Can one prompt really take me from an idea to a business?
+
+Yes. Tell Chat your idea, for example “make me a booking app for dog groomers, and help me sell it”. Clyra plans it, and Vibe Coder writes the software, runs it and checks it on your computer. Then it makes the app’s own landing page, connects a payment processor so people can pay you, sets up login so customers have accounts, adds a download button, and makes a motion graphic ad to launch it with. Change any part by saying what you want. You’ll use your own account with the payment processor, and before a step that can’t be undone, Clyra stops and asks.
+
+#### When can I get it?
+
+Soon. We’re finishing it now. Join the waitlist and we’ll email you when it’s ready.
+
+#### Can I do everything from Chat?
+
+Nearly. Chat can use Gmail, Google Calendar, Drive, Docs, Sheets, Slides, Spotify and Clyra’s own apps, so you ask once and it goes and does it.
+
+#### How much is it?
+
+$20, $40 or $60 a month, in US dollars. Every plan has every app.
+
+#### Where are my files kept?
+
+On your computer: your notes, chats and projects all live there. When you ask for something that needs AI, only that request goes to the AI provider that answers it.
+
+#### Can it do things without asking me?
+
+It stays inside the job you give it. Before a step that can’t be undone, it stops and asks.
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/#plans) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Chat: ask it anything | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/chat/
+
+Chat
+
+## Ask it anything.
+
+Start with a question. Finish with a plan, a draft, an app or a phone call. Everything in Clyra begins here.
+
+Coming soon to macOS Windows
+
+### One box for all of it.
+
+Type, drop in a file, or press Live to talk while you share your screen.
+
+![Clyra Chat’s message box under a greeting, with Google Drive, Gmail, Docs, Sheets, Slides, Calendar and web search below it](https://clyraaiofficial.github.io/clyra-landing/shots/d-chat-1.webp)
+
+### Every app, one key away.
+
+Press ⌘K, turn the wheel, and carry on where the conversation left off.
+
+![The app launcher, a wheel with Vibe Coder chosen at the top and the other apps around it](https://clyraaiofficial.github.io/clyra-landing/shots/d-chat-2.webp)
+
+### Or say it out loud.
+
+Start a call when typing is too slow.
+
+![Clyra’s round blue face on a voice call, with the word Listening](https://clyraaiofficial.github.io/clyra-landing/shots/d-chat-3.webp)
+
+### Everything in Chat.
+
+23 things it does, all in the one app.
+
+#### Ask
+- Live web search Answers from the web as it is now, with sources.
+- Research Reads widely and writes up what it found.
+- Your files and pictures Drop them in and ask about them.
+- Reasoning effort A quick answer, or a long think.
+- Write and brainstorm Drafts, rewrites, ideas and plans.
+- Analyse Charts and breakdowns from what you give it.
+
+#### Get things done
+- Email Find, summarise and draft replies.
+- Calendar See your day and add to it.
+- Drive, Docs, Sheets and Slides Work with what is in your Google account.
+- Maps in the chat Places and routes, shown as you ask.
+- Music Ask for a song or a playlist.
+- Build an app Hand the idea to Vibe Coder.
+- Make a video Start a short from the conversation.
+- Automations Describe a task and let it run on a schedule.
+- To-do list Keep track without leaving the chat.
+
+#### Talk
+- Live Talk it through, with your screen shared if you like.
+- Dictation Say it instead of typing it.
+
+#### Your conversations
+- History and search Find any earlier chat.
+- Temporary chat One that is not kept.
+- Retry and edit Ask again with a note on what to change, and flip between versions.
+- Carry on elsewhere Continue an answer in a new chat.
+- Export Take a conversation with you.
+- A memory you can edit See what it remembers, and remove anything.
+
+[Next Vibe Coder Describe it. Watch it run.](https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Vibe Coder: build apps in plain words | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/
+
+Vibe Coder
+
+## Describe it. Watch it run.
+
+Say what you want to exist. Vibe Coder writes it, runs it and shows it to you, right beside the conversation.
+
+Coming soon to macOS Windows
+
+### It’s running, not rendered.
+
+The live preview is your real app. Click it, use it, then ask for changes.
+
+![A 3D tour of the planets running in Vibe Coder’s live preview, stopped at Earth](https://clyraaiofficial.github.io/clyra-landing/shots/d-vibe-1.webp)
+
+### Start from nothing.
+
+Plan an idea, pick a template, or open a folder you already have.
+
+![Vibe Coder’s start screen: describe what you want to build, plan a new idea, start from a template or open a folder](https://clyraaiofficial.github.io/clyra-landing/shots/d-vibe-2.webp)
+
+### Yours to keep.
+
+Every project is a folder of real files on your computer.
+
+![Vibe Coder’s sidebar with New task, All projects and Library, and a Habit Tracker project](https://clyraaiofficial.github.io/clyra-landing/shots/d-vibe-3.webp)
+
+### Everything in Vibe Coder.
+
+16 things it does, all in the one app.
+
+#### Start
+- Plain words Say what you want to exist.
+- Voice prompts Or say it out loud.
+- Plan mode Agree the plan before a line is written.
+- Templates Begin from something that already works.
+- Open a folder Carry on with a project you have.
+
+#### Watch it run
+- Live preview The finished app, beside the conversation.
+- Desktop, tablet and phone See it at each size.
+- Point at the page Pick an element and say what to change.
+- Preview testing Clyra clicks through it and checks it works.
+- Open in your browser Or copy the preview’s address.
+
+#### The project
+- Real files A folder on your computer.
+- File tree and code editor Read and change any of it.
+- Built-in terminal Run what you need.
+- Design canvas Lay out and adjust the look by hand.
+- Review Look over the changes before you keep them.
+- Project library Everything you have built, in one place.
+
+[Next Browser A web that answers back.](https://clyraaiofficial.github.io/clyra-landing/apps/browser/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Browser: the web, with help | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/browser/
+
+Browser
+
+## A web that answers back.
+
+A proper browser with Clyra sitting next to you. Ask about the page you’re on, or hand over the whole errand.
+
+Coming soon to macOS Windows
+
+### Skip to the point.
+
+Summarise a page, find one line in it, research a topic or compare prices.
+
+![Clyra’s assistant in the browser, offering to summarise the page, find something on it or research a topic](https://clyraaiofficial.github.io/clyra-landing/shots/d-browser-1.webp)
+
+### A real browser first.
+
+Tabs, bookmarks, downloads and private sessions, all where you expect them.
+
+![An article about red pandas open in Clyra’s browser](https://clyraaiofficial.github.io/clyra-landing/shots/d-browser-2.webp)
+
+### One click to ask.
+
+Ask Clyra opens beside the page, so you never lose your place.
+
+![The Ask Clyra button in the browser’s toolbar, with the assistant open beside the page](https://clyraaiofficial.github.io/clyra-landing/shots/d-browser-3.webp)
+
+### Everything in Browser.
+
+14 things it does, all in the one app.
+
+#### Ask Clyra
+- Summarise a page The short version of what you are reading.
+- Snip and ask Draw round part of the page and ask about it.
+- Research with sources Across pages, with where each thing came from.
+- Price checks and comparisons Look it up in more than one place.
+
+#### Let it do the clicking
+- Clicks, typing and scrolling It works through the steps for you.
+- A cursor you can watch Labelled with what it is doing.
+- Take over any time Stop it and carry on yourself.
+
+#### A full browser
+- Tabs Restore closed ones, or reopen the last session.
+- Bookmarks and bookmarks bar Saved and searchable.
+- History and downloads Searchable, and yours to clear.
+- Private sessions Nothing kept afterwards.
+- Find on page and zoom Where you expect them.
+- Your search engine And your own shortcuts on the new tab.
+- Performance mode Easier on battery and memory.
+
+[Next Clyra Bots Send the whole team.](https://clyraaiofficial.github.io/clyra-landing/apps/bots/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Clyra Bots: a team on call | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/bots/
+
+Clyra Bots
+
+## Send the whole team.
+
+Give Chief the goal. Chief plans the work, hands each part to the right bot and brings you back one finished result.
+
+Coming soon to macOS Windows
+
+Chief
+
+Researcher
+
+Developer
+
+Designer
+
+QA
+
+Plans the work, hands it out and puts it back together.
+
+### Always someone free.
+
+See who’s working and who’s ready. Stop the whole team with one button.
+
+### Each with a job.
+
+Research, code, design and testing. Or create a bot of your own.
+
+### One place to ask.
+
+Message Chief, or use @ to bring a particular bot in.
+
+### One goal in. One result out.
+
+Chief plans it. Four bots do it. You get one result.
+
+We’re opening a coffee cart. Get us ready for Saturday.
+
+Chief Done
+
+Researcher 3 compared
+
+Designer Menu ready
+
+Developer Site is live
+
+QA All good
+
+Ready for Saturday. Here’s everything in one place.
+
+### Everything in Clyra Bots.
+
+17 things it does, all in the one app.
+
+#### The team
+- Chief Plans the work and hands it out.
+- Researcher Gathers and compares sources.
+- Developer Builds it.
+- Designer Makes it look right.
+- QA Checks it before you see it.
+- Your own bots A name, a colour, a persona and a job.
+
+#### Running a job
+- One goal Say it once to Chief.
+- Bring a bot in Use @ to ask one directly.
+- Attach files Give the team what they need.
+- Live screens Watch what any bot is doing.
+- Approvals It asks before anything that needs your yes.
+- Stop One button stops the whole team.
+
+#### Tools they can use
+- Browser Look things up and fill things in.
+- Vibe Coder Build pages and apps.
+- Notes and Study Write it down and keep it.
+- Maps Places and routes.
+- Music Something on while they work.
+
+[Next Shorts Studio Posted before lunch.](https://clyraaiofficial.github.io/clyra-landing/apps/shorts/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Shorts Studio: short videos, start to finish | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/shorts/
+
+Shorts Studio
+
+## Posted before lunch.
+
+Text stories, Would You Rather, automatic clips from long videos. Write it, watch it, export it, all in one studio.
+
+Coming soon to macOS Windows
+
+### Never a blank page.
+
+AI Writer drafts the script. You keep the good lines and change the rest.
+
+![Would You Rather questions being written, with percentages for each answer and an AI Writer button](https://clyraaiofficial.github.io/clyra-landing/shots/d-shorts-1.webp)
+
+### See it as you make it.
+
+The preview sits beside your edit, upright and ready for a phone.
+
+![The upright video preview of a Would You Rather question, red against blue](https://clyraaiofficial.github.io/clyra-landing/shots/d-shorts-2.webp)
+
+### Stories in texts.
+
+Type the conversation, swap the sides, and it becomes a video.
+
+![The Fake Texts script, with a message on each line and a switch for who sent it](https://clyraaiofficial.github.io/clyra-landing/shots/d-shorts-3.webp)
+
+### Everything in Shorts Studio.
+
+34 things it does, all in the one app.
+
+#### Make videos
+- AutoClip A long video becomes captioned clips that follow the speaker.
+- Find viral moments Scores the best moments in a long video.
+- Clip cutter Mark the parts you want and save each one.
+- AI video editor Captions, a title, framing and zooms on a short clip.
+- Fake text videos Message stories over gameplay.
+- Would You Rather Timed choice videos, previewed as you go.
+- Reddit stories Put one together in the editor and export it.
+
+#### Ideas and footage
+- AI Brainstormer Talk an idea out, then have it made.
+- AI Writer Drafts the script for you to change.
+- YouTube downloader Save a video, or only its audio.
+- TikTok downloader Save a TikTok video.
+
+#### Editor
+- Timeline Video, sound, titles and transitions on their own lines.
+- Keyframes and easing Animate position, size, turn and fade.
+- 38 transitions Previewed on real footage as you hover.
+- Animation presets One click, then adjust the keys.
+- Subtitle styles Word by word or in lines.
+- Text and shapes Headings, captions and eight shapes.
+- Music and sound effects Search, play and add.
+- Every shape of screen Upright for phones, wide, and more.
+
+#### Free tools, on your computer
+- Trim video Cut to the exact moment.
+- Compress video Smaller files.
+- Merge videos Join clips in your order.
+- Change speed Faster or slower.
+- Reverse video Play it backwards.
+- Change aspect ratio Crop to 9:16, 1:1 and more.
+- Convert to MP4 From MOV, WebM, MKV and more.
+- Convert to MP3 Take the sound from any file.
+- Video to GIF A clip you can share.
+- Volume booster Lift or even out quiet audio.
+- Audio balancer Balance left and right.
+- Mute video Take the sound off.
+
+#### Your work
+- Projects Every tool’s work in one place.
+- Exports and assets What you have made, and what you used.
+- View tracker Keep an eye on how posts are doing.
+
+[Next Notes Plans that look planned.](https://clyraaiofficial.github.io/clyra-landing/apps/notes/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Notes: plan, write and revise | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/notes/
+
+Notes
+
+## Plans that look planned.
+
+Pages that look finished from the first minute. Then flashcards and practice tests made from what you wrote.
+
+Coming soon to macOS Windows
+
+### 51 ways to start.
+
+Event planners, scorecards, reading notes, study dashboards. Pick one and fill it in.
+
+![An event planner for a 60th birthday in Notes, with guests, budget, replies and a task board](https://clyraaiofficial.github.io/clyra-landing/shots/d-notes-1.webp)
+
+### Notes worth rereading.
+
+Covers, columns, quotes, equations and tables that lay themselves out.
+
+![A page of reading notes with a leafy cover, the main argument and key passages](https://clyraaiofficial.github.io/clyra-landing/shots/d-notes-2.webp)
+
+### Boards that keep up.
+
+Switch the same work between a board, a table and a calendar.
+
+![A scorecard in Notes with three objectives and their key results on a board](https://clyraaiofficial.github.io/clyra-landing/shots/d-notes-3.webp)
+
+### Everything in Notes.
+
+18 things it does, all in the one app.
+
+#### Write
+- Templates 51 pages ready to fill in.
+- Blocks Headings, to-dos, callouts, quotes, dividers and code.
+- Equations Written properly, and worked out.
+- Images, audio and covers Pages that look finished.
+- Folders and nested pages Keep a big subject tidy.
+- Backlinks See what points here.
+- Search everything Pages and the blocks inside them.
+- Version history Go back to how it was.
+
+#### Organise
+- Boards, tables and timelines The same work, seen another way.
+- Calendars Month, week and assignment views.
+- Assignment tracker What is due, and when.
+
+#### Study
+- Flashcards Made from your notes, and spaced for memory.
+- Practice tests Questions with marked answers.
+- Study guides One page to revise from.
+- Record a lecture Transcribed and turned into notes.
+
+#### Ask and share
+- Ask Clyra about a page Or have it write one with you.
+- Make notes from a source Paste text or add files.
+- Export PDF, Word, Markdown or a web page.
+
+[Next Maps Go there first.](https://clyraaiofficial.github.io/clyra-landing/apps/maps/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Maps: go there first | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/maps/
+
+Maps
+
+## Go there first.
+
+Plan the whole trip from your desk. Compare the routes, look around the streets, then fly the drive before you leave.
+
+Coming soon to macOS Windows
+
+### Every way there.
+
+Drive, walk, transit or bike, side by side, with stops for fuel, coffee and food.
+
+![Directions to Bondi Beach by car, walking, transit or bike, with a 13 minute and a 14 minute drive to choose from](https://clyraaiofficial.github.io/clyra-landing/shots/d-maps-1.webp)
+
+### See the difference.
+
+Both routes drawn on the map, with what the slower one costs you.
+
+![The drive from Sydney to Bondi Beach drawn on the map, with the other route marked 1 minute slower](https://clyraaiofficial.github.io/clyra-landing/shots/d-maps-2.webp)
+
+### A city that stands up.
+
+Tilt into 3D and learn the streets before you’re on them.
+
+![Sydney’s streets in 3D, with buildings standing up](https://clyraaiofficial.github.io/clyra-landing/shots/d-maps-3.webp)
+
+### Everything in Maps.
+
+15 things it does, all in the one app.
+
+#### Plan
+- Drive, walk, transit and bike Side by side.
+- Route options See what each one costs you.
+- Leave now, depart at, arrive by Times that fit your day.
+- Stops on the way Fuel, EV charging, coffee, food and groceries.
+- Ask in plain words Clyra plans it with you.
+
+#### Look first
+- Flyover Fly the route before you leave.
+- Look Around and street view Stand on the corner from your desk.
+- 3D and satellite Tilt the city, or see it from above.
+- Map layers Show what you need.
+
+#### Go
+- Turn by turn Follow the drive, step by step.
+- Offline maps Download an area.
+- Share a trip Send it on.
+
+#### Places
+- Photos, ratings and reviews Before you choose.
+- Opening hours and contacts With the website and number.
+- Guides, favourites and recents Keep the ones you like.
+
+[Next Care Your computer, looked after.](https://clyraaiofficial.github.io/clyra-landing/apps/care/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Care: your computer, looked after | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/care/
+
+Care
+
+## Your computer, looked after.
+
+One scan for space, speed, battery and startup. You see exactly what it found, and nothing goes without your yes.
+
+Coming soon to macOS Windows
+
+### Know your battery.
+
+Health, charge cycles, temperature, and what’s using the most energy.
+
+![The Battery page in Care, with charge, health and charge cycles](https://clyraaiofficial.github.io/clyra-landing/shots/d-care-1.webp)
+
+### Find what fills it.
+
+Space Lens draws every folder as a ring, so the big ones stand out.
+
+![Space Lens in Care, which draws every folder as a ring sized by what it holds](https://clyraaiofficial.github.io/clyra-landing/shots/d-care-2.webp)
+
+### A quieter start.
+
+Turn off what opens by itself. The app stays, it just waits its turn.
+
+![The Startup page in Care, listing what opens by itself with the computer](https://clyraaiofficial.github.io/clyra-landing/shots/d-care-3.webp)
+
+### Everything in Care.
+
+14 things it does, all in the one app.
+
+#### Scan
+- Smart Care One scan for space, speed, battery and startup.
+- Health check How your computer is doing, at a glance.
+- Review first You see the list and choose what goes.
+
+#### Space
+- Cleanup Clears junk, to the Trash first.
+- Space Lens Folders drawn as rings, biggest first.
+- Disk and storage What is used and what is free.
+
+#### Speed
+- Memory and processor What is using the most.
+- Running apps Quit what you are not using.
+- Startup items Choose what opens by itself.
+- Background helpers See what runs behind the scenes.
+
+#### Battery and devices
+- Battery health Charge cycles, capacity and temperature.
+- Screen time The last seven days.
+- Connected devices Pair your phone.
+- Ask Care anything In plain words.
+
+[Next Calendar Say when. It’s in.](https://clyraaiofficial.github.io/clyra-landing/apps/calendar/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Calendar: your days, in one place | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/calendar/
+
+Calendar
+
+## Say when. It’s in.
+
+Type what’s happening the way you’d say it. Calendar puts it on the right day, shows you what’s open and keeps Google Calendar in step.
+
+Coming soon to macOS Windows
+
+### Type it like you’d say it.
+
+Clyra reads the day and the time as you type, so you see where it will land before you press Return.
+
+![A week in Clyra Calendar, with a new event being typed in plain words](https://clyraaiofficial.github.io/clyra-landing/shots/d-calendar-1.webp)
+
+### What’s coming, in order.
+
+Day, week, month or a plain list, with the gaps you have free down the side.
+
+![Calendar’s agenda view, listing each day’s events with open time down the side](https://clyraaiofficial.github.io/clyra-landing/shots/d-calendar-2.webp)
+
+### Join in one click.
+
+Open an event to edit it, invite people or join the video call.
+
+![A design review opened on the calendar, with a button to join the call](https://clyraaiofficial.github.io/clyra-landing/shots/d-calendar-3.webp)
+
+### Everything in Calendar.
+
+11 things it does, all in the one app.
+
+#### See your time
+- Day, week, month and agenda Switch with one click.
+- Open time Your free slots, ready to copy into a message.
+- Next up What is coming, with a button to join.
+- Search Find any event by title, place or person.
+
+#### Add and change
+- Plain words Type it the way you would say it.
+- Drag Move an event, or stretch it longer.
+- Repeat and alerts Daily to yearly, with a reminder.
+- Colours Tell things apart at a glance.
+
+#### With other people
+- Guests Invite by email and see who is going.
+- Google Meet Add a video call once Google is connected.
+- Google Calendar sync Events stay on your computer until you connect.
+
+[Next Growth Run the whole business.](https://clyraaiofficial.github.io/clyra-landing/apps/growth/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Growth: run your business | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/growth/
+
+Growth
+
+## Run the whole business.
+
+For anyone selling something. Find customers, plan the posts, watch the money come in and hand the busywork to an AI team.
+
+Coming soon to macOS Windows
+
+### Know who’s next.
+
+Leads are scored and sorted, each with the next thing to do and when.
+
+![Leads in Growth, each with a score, a stage and the next thing to do](https://clyraaiofficial.github.io/clyra-landing/shots/d-growth-1.webp)
+
+### A month of posts, planned.
+
+Draft a campaign, approve what you like and post it when you’re ready.
+
+![Planned posts in Growth, marked scheduled, approved, draft or posted](https://clyraaiofficial.github.io/clyra-landing/shots/d-growth-2.webp)
+
+### Watch it come in.
+
+Connect your payment account and see revenue, subscriptions and invoices.
+
+![Revenue in Growth, with payments, subscriptions and a chart by day](https://clyraaiofficial.github.io/clyra-landing/shots/d-growth-3.webp)
+
+### Everything in Growth.
+
+11 things it does, all in the one app.
+
+#### Leads
+- Find prospects Search by kind of business and place.
+- Scores and stages See who to act on first.
+- Draft outreach Read it, approve it, then send it from your own mail.
+- Follow-ups The next step for each, with a date.
+
+#### Marketing
+- Campaigns Start from a goal.
+- Content calendar Plan posts and set reminders.
+- Copy and post Nothing is published without you.
+
+#### Running it
+- AI team Give an assistant a task, once or on a schedule.
+- Revenue and invoices From the payment account you connect.
+- Automations When something happens, be told or add it to the calendar.
+- More than one business Keep each one separate.
+
+[Next Chat Ask it anything.](https://clyraaiofficial.github.io/clyra-landing/apps/chat/)
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: All eleven apps | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/apps/
+
+## Eleven apps. One Clyra.
+
+Chat
+
+Vibe Coder
+
+Browser
+
+Bots
+
+Shorts
+
+Notes
+
+Maps
+
+Care
+
+Calendar
+
+Growth
+
+Music
+
+![Clyra Music, connected to Spotify, with playlists, recently played albums and lyrics for the song that is playing](https://clyraaiofficial.github.io/clyra-landing/shots/music.webp)
+
+Ask it anything. [More about Chat](https://clyraaiofficial.github.io/clyra-landing/apps/chat/)
+
+Describe it. Watch it run. [More about Vibe Coder](https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/)
+
+A web that answers back. [More about Browser](https://clyraaiofficial.github.io/clyra-landing/apps/browser/)
+
+Send the whole team. [More about Clyra Bots](https://clyraaiofficial.github.io/clyra-landing/apps/bots/)
+
+Posted before lunch. [More about Shorts Studio](https://clyraaiofficial.github.io/clyra-landing/apps/shorts/)
+
+Plans that look planned. [More about Notes](https://clyraaiofficial.github.io/clyra-landing/apps/notes/)
+
+Go there first. [More about Maps](https://clyraaiofficial.github.io/clyra-landing/apps/maps/)
+
+Your computer, looked after. [More about Care](https://clyraaiofficial.github.io/clyra-landing/apps/care/)
+
+Say when. It’s in. [More about Calendar](https://clyraaiofficial.github.io/clyra-landing/apps/calendar/)
+
+Run the whole business. [More about Growth](https://clyraaiofficial.github.io/clyra-landing/apps/growth/)
+
+Your Spotify, inside Clyra.
+
+[](https://clyraaiofficial.github.io/clyra-landing/apps/#inside)
+
+### Everything inside.
+
+[![Vibe Coder with a habit tracker it built running beside the conversation](https://clyraaiofficial.github.io/clyra-landing/shots/w-vibe.webp)
+
+Vibe Coder Build an app by describing it](https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/) [![Clyra Maps with Bondi Beach open and the drive from Sydney drawn on the map](https://clyraaiofficial.github.io/clyra-landing/shots/w-maps.webp)
+
+Maps Go there first](https://clyraaiofficial.github.io/clyra-landing/apps/maps/) [![Clyra Notes with an event planner for a 60th birthday](https://clyraaiofficial.github.io/clyra-landing/shots/w-notes.webp)
+
+Notes 51 ways to start a page](https://clyraaiofficial.github.io/clyra-landing/apps/notes/) [![Shorts Studio making a Would You Rather video, with the preview beside the questions](https://clyraaiofficial.github.io/clyra-landing/shots/w-shorts.webp)
+
+Shorts Studio Videos before lunch](https://clyraaiofficial.github.io/clyra-landing/apps/shorts/) [![Clyra’s browser with an article about red pandas and the assistant beside it](https://clyraaiofficial.github.io/clyra-landing/shots/w-browser.webp)
+
+Browser A web that answers back](https://clyraaiofficial.github.io/clyra-landing/apps/browser/) [![Clyra’s app launcher, a wheel with every Clyra app on it](https://clyraaiofficial.github.io/clyra-landing/shots/w-chat.webp)
+
+Chat Every app, one key away](https://clyraaiofficial.github.io/clyra-landing/apps/chat/) [![Clyra Bots with Chief, Researcher, Developer, Designer and QA in the team list](https://clyraaiofficial.github.io/clyra-landing/shots/w-bots.webp)
+
+Clyra Bots Five bots, one boss](https://clyraaiofficial.github.io/clyra-landing/apps/bots/) [![Clyra Care showing battery health](https://clyraaiofficial.github.io/clyra-landing/shots/w-care.webp)
+
+Care Know your battery](https://clyraaiofficial.github.io/clyra-landing/apps/care/) [![Clyra Calendar showing a week of events, with open time down the side](https://clyraaiofficial.github.io/clyra-landing/shots/w-calendar.webp)
+
+Calendar Your week at a glance](https://clyraaiofficial.github.io/clyra-landing/apps/calendar/) [![Clyra Growth showing revenue, leads and pipeline for a coffee cart](https://clyraaiofficial.github.io/clyra-landing/shots/w-growth.webp)
+
+Growth The whole business, one screen](https://clyraaiofficial.github.io/clyra-landing/apps/growth/)
+
+![Clyra Music, connected to Spotify, with playlists, recently played albums and lyrics for the song that is playing](https://clyraaiofficial.github.io/clyra-landing/shots/music.webp)
+
+Music Your Spotify, beside your work
+
+### Everything in Music.
+
+11 things it does, all in the one app.
+
+#### Listen
+- Your Spotify library Connect your Spotify account and play it.
+- Home Made for you, recently played and your favourites.
+- Search and browse Songs, artists, albums and new releases.
+- Full-screen player Big artwork and controls.
+- Lyrics Follow along.
+- In the notch Controls within reach while you work.
+
+#### Organise
+- Playlists Make them and add to them.
+- Queue Choose what comes next.
+- Liked songs, albums and artists All in your library.
+- Shuffle and repeat As you like it.
+- Play on another device Move the music across.
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Everything Chat can use | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/integrations/
+
+## Everything, from Chat.
+
+Ask once. Chat opens the right app and does it.
+
+### Google and Spotify
+
+#### Gmail
+
+Search your email, draft replies, and send them once you’ve checked them.
+- Anything I need to reply to?
+
+#### Google Calendar
+
+Check what’s on and when you’re free.
+- What’s on tomorrow?
+
+#### Google Drive
+
+Find and use your files, and save new ones.
+- Save these notes to Drive
+
+#### Google Docs
+
+Write a new document.
+- Write up the launch plan
+
+#### Google Sheets
+
+Make a new spreadsheet.
+- Make a budget for the coffee cart
+
+#### Google Slides
+
+Make a new deck.
+- Turn it into a short deck
+
+#### Spotify
+
+Search for music and control what’s playing.
+- Play something calm
+
+### And all of Clyra.
+
+#### Vibe Coder
+
+Build an app, change it and preview it.
+- Build a 3D tour of the planets
+
+#### Browser
+
+Research the live web and do the steps on a page.
+- Find a table for two on Friday
+
+#### Clyra Bots
+
+Hand a job to the bot that suits it.
+- Ask Researcher to compare these
+
+#### Shorts Studio
+
+Create short videos and render them.
+- Make clips from this video
+
+#### Notes
+
+Search, read, write, link and organise notes, and make flashcards.
+- Put that in a new note
+
+#### Maps
+
+Show a place on the map.
+- How far is Bondi Beach?
+
+#### Care
+
+Check how your computer is doing.
+- Why is my computer slow?
+
+#### Growth
+
+Open leads, marketing, your AI team, payments and automations.
+- Who should I follow up today?
+
+#### Your computer
+
+Work in other apps with the mouse and keyboard, while you watch.
+- Put my receipts in one folder
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Voice calls and dictation | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/voice/
+
+## Or just talk.
+
+Call Clyra and speak normally. It works while you’re on the line, and asks before it changes anything.
+
+Coming soon to macOS Windows
+
+Picture: Clyra’s voice call screen. You ask to move a three o’clock meeting to Friday; Clyra says Friday is free, asks first, then moves it.
+
+### Show it, don’t explain it.
+
+Press Live to share your screen or camera, then ask about what’s in front of you.
+
+### Dictate anywhere.
+
+Press one key and speak. Your words land in whatever app you’re using.
+
+### Two taps to call.
+
+Press the same key twice and you’re on a call, without leaving what you’re doing.
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Computer use: AI that takes the mouse | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/computer/
+
+## It can take the mouse.
+
+Hand over the fiddly jobs and watch them get done, on your own screen, in your own apps.
+
+Coming soon to macOS Windows
+
+Picture: A Mac desktop with a blue glow around the edge while Clyra files four receipts into a folder, then stops and asks before deleting two duplicates.
+
+### You can see it’s Clyra.
+
+The edge of your screen glows blue, and a small bar says what it’s doing and what comes next.
+
+### Your turn, when it matters.
+
+Before a step that can’t be undone, it stops and waits for you.
+
+### Always yours to take back.
+
+Move the mouse and Clyra pauses. Or press Stop, or send it a message while it works.
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Why Clyra: eleven apps that work together | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/why/
+
+## Your apps should know each other.
+
+In Clyra, they do.
+
+### What you use now, and where it lives in Clyra
+- ChatGPT
+- Claude
+
+In Clyra: Chat Answers and writing
+- Comet
+
+In Clyra: Browser The web, done for you
+- Cursor
+- Lovable
+
+In Clyra: Vibe Coder Code and new apps
+- Manus
+
+In Clyra: Bots Agents that work together
+- CapCut
+- Opus Clip
+
+In Clyra: Shorts Editing and clips
+- Notion
+
+In Clyra: Notes Notes and pages
+- Waze
+
+In Clyra: Maps The way there
+- CleanMyMac
+
+In Clyra: Care Clean-up
+
+In Clyra: Calendar Your days
+
+In Clyra: Growth Running a business
+
+One assistant. One balance, from $20 a month.
+
+Each of these does things Clyra doesn’t, and the other way round. Names and logos belong to their owners, who have not endorsed Clyra.
+
+### One job, both ways.
+
+By hand, in four apps 8 steps
+- Search your email for the booking
+- Copy the time and the place
+- Open your calendar
+- Type it all in
+- Open maps and paste the address
+- Work out when to leave
+- Go back and note when to leave
+- Find something to play
+
+With Clyra 1 sentence
+
+Sort out dinner with Mia on Friday.
+- Found Mia’s email Table for two, 7:30 pm
+- Added it to your calendar Friday, 7:30 pm
+- Planned the drive 13 minutes to Bondi Beach
+- Lined up a playlist Friday drive
+
+You’re set. Leave at 7:15 and the music’s ready.
+
+An illustration of the same job, not a timed test.
+
+### Most AI does one thing well.
+
+Clyra does them together.
+| What it does | Clyra AI | AI chat apps | AI browsers | App builders | Video tools |
+| --- | --- | --- | --- | --- | --- |
+| Answers, with the live web | Yes | Yes | Yes | Some do | Not usually |
+| Builds apps as files on your computer | Yes | Some do | Not usually | Some do | Not usually |
+| Does the clicking in a browser | Yes | Some do | Yes | Not usually | Not usually |
+| Works in the other apps on your computer | Yes | Some do | Not usually | Not usually | Not usually |
+| A team of bots that share one job | Yes | Some do | Not usually | Some do | Not usually |
+| Makes short videos, captions and all | Yes | Some do | Not usually | Not usually | Yes |
+| Notes that become flashcards | Yes | Some do | Not usually | Not usually | Not usually |
+| Maps you can fly through | Yes | Not usually | Not usually | Not usually | Not usually |
+| Looks after your computer | Yes | Not usually | Not usually | Not usually | Not usually |
+
+Yes Some do Not usually
+
+A general view of each kind of product in December 2026. Individual products differ, and some do more.
+
+### And you stay in charge.
+
+#### Kept on your computer.
+
+#### Asks before it matters.
+
+#### Hands back the mouse.
+
+#### Remembers what you allow.
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Questions and answers | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/faq/
+
+## Good questions.
+
+Short answers.
+
+### The basics
+
+#### What is Clyra AI?
+
+One desktop app with eleven apps inside: chat, coding, a browser, bots, video, notes, maps, computer care, a calendar, business tools and your Spotify music. Say what you want and they work on it together.
+
+#### Can Clyra really do anything?
+
+Yes. Clyra has access to every Clyra app, your Google apps once you connect them, and your machine. Ask for anything, and it uses its own initiative to work out the steps and get it done.
+
+#### When can I get it?
+
+Soon. We’re finishing it now. Join the waitlist and we’ll email you when it’s ready.
+
+#### Does it work on Mac and Windows?
+
+Yes, both. macOS Windows
+
+#### Do I need to know how to code?
+
+No. Describe the app you want in plain words, watch it run, then say what to change.
+
+#### Do I need any other AI subscription?
+
+No. AI is part of every plan, so there are no keys to find and nothing to set up.
+
+#### Can I do everything from Chat?
+
+Nearly. Chat can use Gmail, Google Calendar, Drive, Docs, Sheets, Slides, Spotify and Clyra’s own apps, so you ask once and it goes and does it.
+
+#### Does it work with Google and Spotify?
+
+Yes. Connect Gmail, Calendar, Drive, Docs, Sheets, Slides and Spotify, and just ask.
+
+#### Can one prompt really take me from an idea to a business?
+
+Yes. Tell Chat your idea, for example “make me a booking app for dog groomers, and help me sell it”. Clyra plans it, and Vibe Coder writes the software, runs it and checks it on your computer. Then it makes the app’s own landing page, connects a payment processor so people can pay you, sets up login so customers have accounts, adds a download button, and makes a motion graphic ad to launch it with. Change any part by saying what you want. You’ll use your own account with the payment processor, and before a step that can’t be undone, Clyra stops and asks.
+
+### Price
+
+#### How much is it?
+
+$20, $40 or $60 a month, in US dollars. Every plan has every app.
+
+#### What’s the difference between the plans?
+
+Only the number of credits: 25,000 on Starter, 175,000 on Pro and 425,000 on Ultra.
+
+#### What is a credit?
+
+It’s how Clyra counts AI work. Small jobs cost a few, big jobs cost more: a study task is 10 credits, a Vibe Coder task is 60.
+
+#### Will I know the cost before a big job?
+
+Yes. At launch, Clyra will show the cost before a big job starts, and what’s left in your balance.
+
+### Privacy and control
+
+#### Where are my files kept?
+
+On your computer: your notes, chats and projects all live there. When you ask for something that needs AI, only that request goes to the AI provider that answers it.
+
+#### Can it do things without asking me?
+
+It stays inside the job you give it. Before a step that can’t be undone, it stops and asks.
+
+#### Can I stop it halfway?
+
+Any time. Move your mouse, press Stop, or just tell it.
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Pricing: $20, $40 or $60 a month | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/pricing/
+
+## One balance. Every app.
+
+Coming soon.
+
+### Plans
+
+#### Starter
+
+$20 a month
+
+For trying every app and lighter weeks.
+
+25,000 credits a month
+
+Spent on one thing, that’s
+- Up to 416 Vibe Coder tasks
+- Up to 1,250 Browser tasks
+- Up to 2,500 minutes of voice calls
+
+#### Pro
+
+$40 a month
+
+For building and browsing most days.
+
+175,000 credits a month
+
+Spent on one thing, that’s
+- Up to 2,916 Vibe Coder tasks
+- Up to 8,750 Browser tasks
+- Up to 17,500 minutes of voice calls
+
+#### Ultra
+
+$60 a month
+
+For your busiest months.
+
+425,000 credits a month
+
+Spent on one thing, that’s
+- Up to 7,083 Vibe Coder tasks
+- Up to 21,250 Browser tasks
+- Up to 42,500 minutes of voice calls
+
+On every plan
+- All eleven apps
+- Five bots
+- Voice calls
+- Computer use
+- One shared balance
+
+### What every plan opens.
+
+All eleven apps, whichever plan you choose.
+
+[![Clyra’s chat answering a request to plan a relaxed Saturday in Kyoto, with earlier chats down the side](https://clyraaiofficial.github.io/clyra-landing/shots/m-chat.webp)
+
+Chat
+
+#### Ask it anything.
+
+Questions, drafts, research, files. Chat looks things up on the live web and works with your files, email and calendar.](https://clyraaiofficial.github.io/clyra-landing/apps/chat/) [![Vibe Coder with a finished 3D tour of the planets running in the live preview](https://clyraaiofficial.github.io/clyra-landing/shots/m-vibe.webp)
+
+Vibe Coder
+
+#### Describe it. Watch it run.
+
+Tell Vibe Coder what you want in plain words. The finished app runs next to the conversation, so you change it by saying what to change.](https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/) [![Clyra’s browser with an article about red pandas open, and the assistant summarising it beside the page](https://clyraaiofficial.github.io/clyra-landing/shots/m-browser.webp)
+
+Browser
+
+#### A web that answers back.
+
+Read a page with Clyra beside you. Ask what it says, find the one line you need, or hand over the clicking.](https://clyraaiofficial.github.io/clyra-landing/apps/browser/) [![Clyra Bots launching a coffee cart: the team on the left, Chief handing out the work, and the website it is making on the right](https://clyraaiofficial.github.io/clyra-landing/shots/m-bots.webp)
+
+Clyra Bots
+
+#### Send the whole team.
+
+Give Chief the goal. Chief plans the work, hands each part to the right bot and brings you back one finished result.](https://clyraaiofficial.github.io/clyra-landing/apps/bots/) [![Shorts Studio finding the funny moments in a long video, with a captioned clip in the upright preview](https://clyraaiofficial.github.io/clyra-landing/shots/m-shorts.webp)
+
+Shorts Studio
+
+#### Posted before lunch.
+
+Fake text stories, Would You Rather and automatic clips. Write the script, see the video as you go, export it upright and ready.](https://clyraaiofficial.github.io/clyra-landing/apps/shorts/) [![Clyra Notes with a page called Launch week being written, under a cover of layered hills](https://clyraaiofficial.github.io/clyra-landing/shots/m-notes.webp)
+
+Notes
+
+#### Plans that look planned.
+
+Start from one of 51 templates and have a proper page in a minute. Boards, tables, covers, and flashcards when it’s for an exam.](https://clyraaiofficial.github.io/clyra-landing/apps/notes/) [![Clyra Maps showing a 13 minute drive from Sydney to Bondi Beach](https://clyraaiofficial.github.io/clyra-landing/shots/m-maps.webp)
+
+Maps
+
+#### Go there first.
+
+Compare routes, look around in 3D, or fly the whole drive before you leave the house. Ask in plain words and it plans the stops.](https://clyraaiofficial.github.io/clyra-landing/apps/maps/) [![Clyra Care part way through a scan, with processor, memory and free space along the top](https://clyraaiofficial.github.io/clyra-landing/shots/m-care.webp)
+
+Care
+
+#### Your computer, looked after.
+
+One scan checks space, speed, battery and what starts up with your computer. You see the list and choose what goes.](https://clyraaiofficial.github.io/clyra-landing/apps/care/) [![Clyra Calendar showing a week of events in colour, with open time and what is next down the side](https://clyraaiofficial.github.io/clyra-landing/shots/m-calendar.webp)
+
+Calendar
+
+#### Say when. It’s in.
+
+Type “Coffee with Sam Friday 10am” and it’s booked. See your day, week or month, and find the gaps without hunting for them.](https://clyraaiofficial.github.io/clyra-landing/apps/calendar/) [![Clyra Growth showing revenue, new leads and pipeline for a coffee cart, with the best leads to act on](https://clyraaiofficial.github.io/clyra-landing/shots/m-growth.webp)
+
+Growth
+
+#### Run the whole business.
+
+Leads, marketing, payments and an AI team, on one screen. See who to call next, what goes out this week and what came in.](https://clyraaiofficial.github.io/clyra-landing/apps/growth/) [![Clyra Music, connected to Spotify, with playlists, recently played albums and lyrics for the song that is playing](https://clyraaiofficial.github.io/clyra-landing/shots/music.webp)
+
+Music
+
+#### Your Spotify, inside Clyra.
+
+Connect your Spotify account and Clyra plays your music, with your playlists, the queue and lyrics a glance away.](https://clyraaiofficial.github.io/clyra-landing/apps/#music)
+
+### Compare plans.
+
+The most each plan could do if you spent the whole month’s credits on one thing.
+| Up to, each month | Cost | Starter $20 | Pro $40 | Ultra $60 |
+| Credits | Shared | 25,000 | 175,000 | 425,000 |
+| Vibe Coder tasks | 60 credits a task | Up to 416 | Up to 2,916 | Up to 7,083 |
+| Browser tasks | 20 credits a task | Up to 1,250 | Up to 8,750 | Up to 21,250 |
+| AI clips 10-minute videos | 1 credit a source minute | Up to 2,500 | Up to 17,500 | Up to 42,500 |
+| Narrated videos 1-minute videos | 20 credits a narrated minute | Up to 1,250 | Up to 8,750 | Up to 21,250 |
+| Study tasks tasks | 10 credits a task | Up to 2,500 | Up to 17,500 | Up to 42,500 |
+| Voice calls minutes, voice only | 10 credits a minute | Up to 2,500 | Up to 17,500 | Up to 42,500 |
+| Image analysis images | 8 credits an image | Up to 3,125 | Up to 21,875 | Up to 53,125 |
+| Live screen or camera minutes | 50 credits a minute | Up to 500 | Up to 3,500 | Up to 8,500 |
+
+These are limits for one tool at a time, not allowances you get together. Real use depends on the size of each job. Rates for Chat and Bots will be listed here before launch. Prices are in USD.
+
+### Good questions.
+
+[See all of them](https://clyraaiofficial.github.io/clyra-landing/faq/)
+
+#### What is Clyra AI?
+
+One desktop app with eleven apps inside: chat, coding, a browser, bots, video, notes, maps, computer care, a calendar, business tools and your Spotify music. Say what you want and they work on it together.
+
+#### Can Clyra really do anything?
+
+Yes. Clyra has access to every Clyra app, your Google apps once you connect them, and your machine. Ask for anything, and it uses its own initiative to work out the steps and get it done.
+
+#### Can one prompt really take me from an idea to a business?
+
+Yes. Tell Chat your idea, for example “make me a booking app for dog groomers, and help me sell it”. Clyra plans it, and Vibe Coder writes the software, runs it and checks it on your computer. Then it makes the app’s own landing page, connects a payment processor so people can pay you, sets up login so customers have accounts, adds a download button, and makes a motion graphic ad to launch it with. Change any part by saying what you want. You’ll use your own account with the payment processor, and before a step that can’t be undone, Clyra stops and asks.
+
+#### When can I get it?
+
+Soon. We’re finishing it now. Join the waitlist and we’ll email you when it’s ready.
+
+#### Can I do everything from Chat?
+
+Nearly. Chat can use Gmail, Google Calendar, Drive, Docs, Sheets, Slides, Spotify and Clyra’s own apps, so you ask once and it goes and does it.
+
+#### How much is it?
+
+$20, $40 or $60 a month, in US dollars. Every plan has every app.
+
+#### Where are my files kept?
+
+On your computer: your notes, chats and projects all live there. When you ask for something that needs AI, only that request goes to the AI provider that answers it.
+
+#### Can it do things without asking me?
+
+It stays inside the job you give it. Before a step that can’t be undone, it stops and asks.
+
+### Coming soon.
+
+Join the waitlist and we’ll email you when Clyra is ready. One assistant for your whole computer.
+
+Email address
+
+Join the waitlist
+- macOS
+- Windows
+
+[See pricing](https://clyraaiofficial.github.io/clyra-landing/pricing/) [Privacy](https://clyraaiofficial.github.io/clyra-landing/privacy/) [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/)
+
+---
+
+# Page: Join the waitlist | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/waitlist/
+
+## Be first in line.
+
+Join the waitlist and we’ll email you when Clyra is ready for macOS and Windows.
+
+Email
+
+About you
+
+Your place
+
+Email address
+
+Join the waitlist
+
+The waitlist is closed for now.
+
+Only used to tell you about Clyra. Leave any time. By joining you agree to our [Terms](https://clyraaiofficial.github.io/clyra-landing/terms/) and [Privacy Policy](https://clyraaiofficial.github.io/clyra-landing/privacy/).
+
+Turn on JavaScript to join the list.
+
+### What happens next.
+- You’re on the list. Tell us your computer, the apps you want most and what you’d ask Clyra to do.
+- Invite friends. Your own link moves you up the line each time a friend joins with it.
+- We email you. When Clyra is ready for your computer, you’ll hear from us.
+
+### Eleven apps are waiting.
+
+[Chat](https://clyraaiofficial.github.io/clyra-landing/apps/chat/) [Vibe Coder](https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/) [Browser](https://clyraaiofficial.github.io/clyra-landing/apps/browser/) [Bots](https://clyraaiofficial.github.io/clyra-landing/apps/bots/) [Shorts](https://clyraaiofficial.github.io/clyra-landing/apps/shorts/) [Notes](https://clyraaiofficial.github.io/clyra-landing/apps/notes/) [Maps](https://clyraaiofficial.github.io/clyra-landing/apps/maps/) [Care](https://clyraaiofficial.github.io/clyra-landing/apps/care/) [Calendar](https://clyraaiofficial.github.io/clyra-landing/apps/calendar/) [Growth](https://clyraaiofficial.github.io/clyra-landing/apps/growth/) [Music](https://clyraaiofficial.github.io/clyra-landing/apps/#music)
+
+---
+
+# Page: Privacy Policy | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/privacy/
+
+## Privacy.
+
+What this website keeps, why, and how to stop it. Updated 1 January 2027.
+
+### In short
+- We count visits to see which pages are read. You can turn that off below.
+- If you’ve joined the waitlist and counting is on, we note on your entry when you come back.
+- We set no cookies, show no ads, sell nothing about you and don’t follow you to other websites.
+- We only have your name or email if you join the waitlist, and you can delete them yourself.
+
+### Who we are
+
+Clyra AI (“we”) runs this website from Australia. This policy covers the website and its waitlist. The Clyra app isn’t released yet and will have its own.
+
+### If you join the waitlist
+- Your email address, and when you joined.
+- What you tell us after joining: your first name, your computer, the apps you want and what you’d use Clyra for.
+- If a friend’s link brought you, which entry that was, and the name of the site you came from.
+- The country you connected from, and your computer or phone’s time zone. Your precise location is never asked for.
+- What you joined on: the kind of device, its system and version, the browser, and the model if it is an Android phone.
+- While counting is on, when you’re on the website in the browser you joined with: whether you’re here now, and when your last few visits (at most eight) began and ended.
+
+We use it to tell you when Clyra is ready, to decide what to finish first, to see whether people who joined are still interested and to keep the line in order. Your entry, and the visit times on it, stay until you leave the list, or until we no longer need the list. Turning counting off stops new visit times being noted.
+
+### What we track
+
+Besides what you give us when you join the waitlist, above, this is all of it. There are no advertising or tracking cookies, no pixels and no third-party analytics. A notice tells you about counting the first time you visit.
+
+#### Counting visits
+
+When counting is on, a page tells us which page it is, the site or campaign that sent you, whether you’re on a phone, tablet or computer, its system and version, the browser, the model if it is an Android phone, your time zone, your country, and a random number kept in your browser so the same visitor isn’t counted twice. While a page is open it says so every few seconds, so we can see how many people are here; which page that is, under a random number, is held for under a minute. So that we can see when someone was last here, the time and the number of people on the website at that moment are kept, with nothing about who they were.
+
+To learn the country, your browser asks Cloudflare, which sees your internet address in order to answer. From part of that address and your screen size, system and time zone, your browser also makes a scrambled mark, so one device using two browsers is counted once. The address itself is never sent to us or stored. Visit records don’t carry your name or email, and are deleted after 25 months. The visit times on a waitlist entry, above, are kept with that entry instead. Devices we use to run the website are left out.
+
+In the United Kingdom and Europe nothing is counted unless you say yes. Everywhere else it is on until you turn it off. If your browser sends “Global Privacy Control” or “Do Not Track”, you aren’t counted.
+
+#### Comments on our own posts
+
+We keep the public figures for Clyra’s own TikTok and Instagram posts, including comments anyone can see there with the name shown beside them, so we can read and answer them in one place. They are not joined to anything else, and are kept in the same private Google Sheet. To have one removed, delete it where you posted it, or reply to any email we’ve sent you.
+
+### Your choice about counting
+
+Counting needs JavaScript. Without it, nothing is counted.
+
+### Cookies and browser storage
+
+This website sets no cookies. It keeps a few small notes in your browser’s own storage, which you can clear at any time in your browser’s settings.
+- Counting (only when it is on): a random number, which pages were counted in the last half hour and, until you close the tab, your country and the scrambled mark.
+- Your counting choice : whether you said yes or no.
+- Waitlist : a private key to your own entry and your place in line, the invite code of the link that brought you, and whether the list was open when last asked.
+- Announcements : that you closed one, until you close the tab.
+- The page : where you had scrolled to, until you close the tab.
+
+### Who else handles it
+- Google holds the waitlist and visit records, in a Google Sheet that only Clyra can open, and runs the small script that writes to it. Pages also ask it whether the list is open. [Google’s privacy policy](https://policies.google.com/privacy).
+- GitHub hosts the website and logs visitors’ internet addresses for security. [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- Cloudflare tells your browser which country it is connected from. [Cloudflare’s privacy policy](https://www.cloudflare.com/privacypolicy/).
+
+These companies may process information in the United States and other countries outside yours, under their own safeguards. We don’t give your information to anyone else unless the law requires it.
+
+### Why we’re allowed to
+
+If you’re in the United Kingdom or Europe: we hold your waitlist entry and count your visit because you asked us to or agreed to it, and you can withdraw that at any time. Keeping the website secure and working is our legitimate interest.
+
+### Your rights
+- See, correct or delete your entry. Open [the waitlist](https://clyraaiofficial.github.io/clyra-landing/waitlist/) in the browser you joined with. “Leave the list” deletes your entry straight away. From another device, reply to any email we’ve sent you.
+- Stop being counted. Use the button above. It also removes the random number from your browser.
+- Complain. Tell us first and we’ll answer within 30 days. You can also go to the [Office of the Australian Information Commissioner](https://www.oaic.gov.au/privacy/privacy-complaints), the UK’s [Information Commissioner](https://ico.org.uk/make-a-complaint/) or your local data protection authority.
+
+### Security
+
+The website is served over an encrypted connection and the records are private to Clyra. No system is perfectly secure, and if something goes wrong with your information we will tell you as the law requires.
+
+### Children
+
+The waitlist is for people aged 16 or over. If someone younger has joined, reply to any email we’ve sent you and we’ll delete the entry.
+
+### Changes
+
+If this policy changes, the new one appears here with a new date. See also our [Terms of Use](https://clyraaiofficial.github.io/clyra-landing/terms/).
+
+---
+
+# Page: Terms of Use | Clyra AI
+
+https://clyraaiofficial.github.io/clyra-landing/terms/
+
+## Terms of Use.
+
+For this website and its waitlist. Updated 1 January 2027.
+
+### Agreeing to these terms
+
+By using this website or joining the waitlist you agree to these terms. If you don’t, please don’t use them. The Clyra app will have its own terms when it is released.
+
+### Clyra is not released yet
+
+This website describes an app we are still building. Screens show sample content. Features, apps, plans, prices and timing may change, and some may not be released. Nothing here is an offer to sell. Prices are in US dollars unless it says otherwise, and you’ll be shown the final price and terms before paying anything.
+
+Where this website says Clyra can help take an idea to a business, it describes what the app is being built to do. We don’t promise that anything you build will sell or earn money. What you sell, what you charge and the rules that apply to it, including your payment processor’s own terms, are yours to look after.
+
+### Cookies and counting visits
+
+We count visits to this website: the pages opened, your country and your device. If you have joined the waitlist, we also note on your entry when you come back. We use no advertising cookies. In the United Kingdom and Europe we count only if you say yes; elsewhere you can turn it off at any time. Our [Privacy Policy](https://clyraaiofficial.github.io/clyra-landing/privacy/#tracking) lists exactly what is collected.
+
+### The waitlist
+- Joining is free. You must be 16 or over and use your own email address, once.
+- A place in line does not guarantee access, a date, a price or any benefit.
+- Friends who join with your invite link move you up. Places and invites have no cash value and can’t be sold or transferred.
+- Don’t add fake or borrowed addresses, use bots, or send your link as spam. We may remove entries that do.
+- By joining you agree we may email you about Clyra. Every such email will let you stop them.
+- You can leave at any time, and we may change or close the list.
+
+### Using the website
+
+Don’t try to break, overload or get into any part of it that isn’t public, or use it for anything unlawful. Search engines and AI assistants are welcome to read its public pages.
+
+### What belongs to whom
+
+The words, design, pictures and films here belong to Clyra AI or are used with permission or under an open licence. You may share links and short quotes with credit. Other companies’ names and logos belong to them, and they have not endorsed Clyra.
+
+### Links to other websites
+
+We don’t control other websites and aren’t responsible for what is on them.
+
+### Your consumer rights, and our responsibility
+
+Nothing in these terms excludes or limits any right or guarantee you have under the Australian Consumer Law, or any other law that can’t be excluded.
+
+Apart from that, the website is free and provided as it is. We take reasonable care but don’t promise it will always be available or free of mistakes, and to the extent the law allows we aren’t liable for indirect or unforeseeable loss from using it.
+
+### Changes and law
+
+We may update these terms; the date above shows when. Changes don’t apply backwards. The laws of Australia apply, and if you live elsewhere you keep the protections your local law gives you.
+
+### Questions
+
+To reach us, reply to any email we’ve sent you. What we collect is in our [Privacy Policy](https://clyraaiofficial.github.io/clyra-landing/privacy/).

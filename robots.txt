@@ -1,0 +1,7 @@
+# Everyone is welcome here, AI agents included.
+# A plain text guide to the site: https://clyraaiofficial.github.io/clyra-landing/llms.txt
+# The same facts as JSON: https://clyraaiofficial.github.io/clyra-landing/clyra.json
+User-agent: *
+Allow: /
+
+Sitemap: https://clyraaiofficial.github.io/clyra-landing/sitemap.xml

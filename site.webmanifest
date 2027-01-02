@@ -1,0 +1,21 @@
+{
+ "name": "Clyra AI",
+ "short_name": "Clyra",
+ "description": "Clyra AI is one desktop app for macOS and Windows with eleven apps inside: Chat, Vibe Coder, Browser, Clyra Bots, Shorts Studio, Notes, Maps, Care, Calendar, Growth and Music (Clyra Music connects to your Spotify account). You say what you want in plain words, and they work on it together. It is coming soon and cannot be downloaded yet.",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "logo.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+# Clyra AI
+
+> Clyra AI is one desktop app for macOS and Windows with eleven apps inside: Chat, Vibe Coder, Browser, Clyra Bots, Shorts Studio, Notes, Maps, Care, Calendar, Growth and Music (Clyra Music connects to your Spotify account). You say what you want in plain words, and they work on it together. It is coming soon and cannot be downloaded yet.
+
+## Key facts
+
+- Official website: https://clyraaiofficial.github.io/clyra-landing/
+- What it is: a desktop app. “Clyra AI” here means this app; other products and companies with similar names are described on their own sites, not this one.
+- Status: coming soon. There is no download yet. There is a waiting list at https://clyraaiofficial.github.io/clyra-landing/waitlist/.
+- Runs on: macOS and Windows.
+- Clyra Music: connects to your Spotify account and plays your music. It is a connection to your own Spotify, not an AI music maker: it does not generate songs.
+- Price: Starter $20, Pro $40, Ultra $60 a month, in US dollars. Every plan has every app.
+- Credits: one monthly balance shared by every app. Starter 25,000, Pro 175,000, Ultra 425,000.
+- AI is part of every plan, so no other AI subscription or key is needed.
+- Works with: Gmail, Google Calendar, Drive, Docs, Sheets, Slides and Spotify.
+
+## Apps
+
+- [Chat](https://clyraaiofficial.github.io/clyra-landing/apps/chat/index.md): Ask it anything. Start with a question. Finish with a plan, a draft, an app or a phone call. Everything in Clyra begins here.
+- [Vibe Coder](https://clyraaiofficial.github.io/clyra-landing/apps/vibe-coder/index.md): Build apps in plain words. Say what you want to exist. Vibe Coder writes it, runs it and shows it to you, right beside the conversation.
+- [Browser](https://clyraaiofficial.github.io/clyra-landing/apps/browser/index.md): The web, with help. A proper browser with Clyra sitting next to you. Ask about the page you’re on, or hand over the whole errand.
+- [Clyra Bots](https://clyraaiofficial.github.io/clyra-landing/apps/bots/index.md): A team on call. Give Chief the goal. Chief plans the work, hands each part to the right bot and brings you back one finished result.
+- [Shorts Studio](https://clyraaiofficial.github.io/clyra-landing/apps/shorts/index.md): Short videos, start to finish. Text stories, Would You Rather, automatic clips from long videos. Write it, watch it, export it, all in one studio.
+- [Notes](https://clyraaiofficial.github.io/clyra-landing/apps/notes/index.md): Plan, write and revise. Pages that look finished from the first minute. Then flashcards and practice tests made from what you wrote.
+- [Maps](https://clyraaiofficial.github.io/clyra-landing/apps/maps/index.md): Go there first. Plan the whole trip from your desk. Compare the routes, look around the streets, then fly the drive before you leave.
+- [Care](https://clyraaiofficial.github.io/clyra-landing/apps/care/index.md): Your computer, looked after. One scan for space, speed, battery and startup. You see exactly what it found, and nothing goes without your yes.
+- [Calendar](https://clyraaiofficial.github.io/clyra-landing/apps/calendar/index.md): Your days, in one place. Type what’s happening the way you’d say it. Calendar puts it on the right day, shows you what’s open and keeps Google Calendar in step.
+- [Growth](https://clyraaiofficial.github.io/clyra-landing/apps/growth/index.md): Run your business. For anyone selling something. Find customers, plan the posts, watch the money come in and hand the busywork to an AI team.
+- [Music](https://clyraaiofficial.github.io/clyra-landing/apps/#music): Plays your Spotify. Connect your Spotify account and Clyra plays your music, with your playlists, the queue and lyrics a glance away. It is a connection to your own Spotify, not an AI music maker: it does not generate songs.
+
+## What Chat can do in each app
+
+- Gmail: Search your email, draft replies, and send them once you’ve checked them. Example: “Anything I need to reply to?”
+- Google Calendar: Check what’s on and when you’re free. Example: “What’s on tomorrow?”
+- Google Drive: Find and use your files, and save new ones. Example: “Save these notes to Drive”
+- Google Docs: Write a new document. Example: “Write up the launch plan”
+- Google Sheets: Make a new spreadsheet. Example: “Make a budget for the coffee cart”
+- Google Slides: Make a new deck. Example: “Turn it into a short deck”
+- Spotify: Search for music and control what’s playing. Example: “Play something calm”
+- Vibe Coder: Build an app, change it and preview it. Example: “Build a 3D tour of the planets”
+- Browser: Research the live web and do the steps on a page. Example: “Find a table for two on Friday”
+- Clyra Bots: Hand a job to the bot that suits it. Example: “Ask Researcher to compare these”
+- Shorts Studio: Create short videos and render them. Example: “Make clips from this video”
+- Notes: Search, read, write, link and organise notes, and make flashcards. Example: “Put that in a new note”
+- Maps: Show a place on the map. Example: “How far is Bondi Beach?”
+- Care: Check how your computer is doing. Example: “Why is my computer slow?”
+- Growth: Open leads, marketing, your AI team, payments and automations. Example: “Who should I follow up today?”
+- Your computer: Work in other apps with the mouse and keyboard, while you watch. Example: “Put my receipts in one folder”
+
+## Pages
+
+- [Clyra AI: chat, code, browse and create in one desktop app](https://clyraaiofficial.github.io/clyra-landing/index.md): Say it and Clyra does it. One AI desktop app for chat, coding, browsing, notes, video and maps, with Google and Spotify built in. Coming soon to macOS and Windows.
+- [All eleven apps | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/apps/index.md): Chat, Vibe Coder, Browser, Bots, Shorts Studio, Notes, Maps, Care, Calendar, Growth and Music. Eleven apps in one, coming soon.
+- [Everything Chat can use | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/integrations/index.md): Clyra’s Chat works with Gmail, Google Calendar, Drive, Docs, Sheets, Slides, Spotify and every Clyra app. See what it can do in each.
+- [Voice calls and dictation | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/voice/index.md): Call Clyra and speak normally, share your screen, or dictate into any app on your computer.
+- [Computer use: AI that takes the mouse | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/computer/index.md): Hand Clyra the fiddly jobs on your computer and watch it work. It stops before anything that can’t be undone.
+- [Why Clyra: eleven apps that work together | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/why/index.md): One place for the things you use a pile of apps for, kept on your computer and under your control.
+- [Questions and answers | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/faq/index.md): What Clyra AI is, what it costs, what it runs on and how it looks after your files.
+- [Pricing: $20, $40 or $60 a month | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/pricing/index.md): Clyra is $20, $40 or $60 a month, in US dollars, with 25,000, 175,000 or 425,000 credits shared by every app. Coming soon.
+- [Join the waitlist | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/waitlist/index.md): Join the Clyra AI waitlist and we’ll email you when it’s ready for macOS and Windows.
+- [Privacy Policy | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/privacy/index.md): What the Clyra AI website and waitlist collect, what is kept in your browser, and your choices.
+- [Terms of Use | Clyra AI](https://clyraaiofficial.github.io/clyra-landing/terms/index.md): The terms for using the Clyra AI website and joining its waitlist.
+
+## Everything in one file
+
+- [Full text](https://clyraaiofficial.github.io/clyra-landing/llms-full.txt): every app, feature, price, answer and picture on the site, in words.
+- [Facts as JSON](https://clyraaiofficial.github.io/clyra-landing/clyra.json): apps, features, integrations, prices, credits and answers.
